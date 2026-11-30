@@ -198,6 +198,30 @@
   ],
   "news": [
     {
+      "service": "Liquid AI",
+      "title": "d1.3-ultra 의사결정 모델 공개",
+      "date": "2026-11-28",
+      "file": "News/2026-11-28-liquid-ai-d13-ultra.html"
+    },
+    {
+      "service": "GigaChat",
+      "title": "GigaEdge Enhance SDK 공개",
+      "date": "2026-11-27",
+      "file": "News/2026-11-27-gigaedge-enhance-sdk.html"
+    },
+    {
+      "service": "GigaChat",
+      "title": "GigaChat 3.5 Omni 오픈 가중치 공개",
+      "date": "2026-11-27",
+      "file": "News/2026-11-27-gigachat-35-omni.html"
+    },
+    {
+      "service": "GigaChat",
+      "title": "GigaAM-v4 및 Multilingual-v2 공개",
+      "date": "2026-11-27",
+      "file": "News/2026-11-27-gigaam-v4-multilingual-v2.html"
+    },
+    {
       "service": "Claude",
       "title": "아티팩트 Mac 및 Windows 앱 설치 베타",
       "date": "2026-11-24",
@@ -3998,6 +4022,10 @@
     {
       "name": "LG AI Research",
       "color": "#a50034"
+    },
+    {
+      "name": "GigaChat",
+      "color": "#a04680"
     }
   ]
 }
