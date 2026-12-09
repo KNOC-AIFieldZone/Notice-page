@@ -205,6 +205,36 @@
   ],
   "news": [
     {
+      "service": "Meta AI",
+      "title": "Muse Ember 1.1 공개",
+      "date": "2026-12-08",
+      "file": "News/2026-12-08-meta-ai-muse-ember-11.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini Robotics ER 2 Streaming 프리뷰 공개",
+      "date": "2026-12-08",
+      "file": "News/2026-12-08-gemini-robotics-er-2-streaming.html"
+    },
+    {
+      "service": "ElevenLabs",
+      "title": "ElevenAgents Memory와 Routines 공개",
+      "date": "2026-12-08",
+      "file": "News/2026-12-08-elevenlabs-memory-routines.html"
+    },
+    {
+      "service": "Canva AI",
+      "title": "Cora AI 디자인 어시스턴트 공개",
+      "date": "2026-12-08",
+      "file": "News/2026-12-08-canva-cora.html"
+    },
+    {
+      "service": "OpenAI",
+      "title": "ChatGPT dot 이메일 작업 지원",
+      "date": "2026-12-08",
+      "file": "News/2026-12-08-openai-dot-email.html"
+    },
+    {
       "service": "ElevenLabs",
       "title": "ElevenCreative Audio Effects 출시",
       "date": "2026-12-07",
