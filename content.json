@@ -205,6 +205,36 @@
   ],
   "news": [
     {
+      "service": "Gemini",
+      "title": "업무용 Gemini agent 글로벌 확대와 minis 프리뷰",
+      "date": "2026-12-09",
+      "file": "News/2026-12-09-gemini-agent-global-minis.html"
+    },
+    {
+      "service": "Perplexity",
+      "title": "Teammates 공동 작업 공개",
+      "date": "2026-12-09",
+      "file": "News/2026-12-09-perplexity-multiplayer-teammates.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Nano Banana 3 이미지 모델 공개",
+      "date": "2026-12-09",
+      "file": "News/2026-12-09-gemini-nano-banana-3.html"
+    },
+    {
+      "service": "Google",
+      "title": "Google Pics 레이어 기반 이미지 편집 추가",
+      "date": "2026-12-09",
+      "file": "News/2026-12-09-google-pics-layer-editing.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Google Meet AI 회의록·전사 25개 언어 지원",
+      "date": "2026-12-09",
+      "file": "News/2026-12-09-gemini-meet-25-languages.html"
+    },
+    {
       "service": "Meta AI",
       "title": "Muse Ember 1.1 공개",
       "date": "2026-12-08",
