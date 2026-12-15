@@ -205,6 +205,30 @@
   ],
   "news": [
     {
+      "service": "Runway",
+      "title": "Runway Dev Kling 4.5 지원",
+      "date": "2026-12-14",
+      "file": "News/2026-12-14-runway-dev-kling-45.html"
+    },
+    {
+      "service": "xAI",
+      "title": "Grok Bot 1.11.2 공개",
+      "date": "2026-12-14",
+      "file": "News/2026-12-14-xai-grok-bot-1112.html"
+    },
+    {
+      "service": "ElevenLabs",
+      "title": "ElevenAgents Architect 자동 개선 기능 확장",
+      "date": "2026-12-14",
+      "file": "News/2026-12-14-elevenlabs-architect-self-improving.html"
+    },
+    {
+      "service": "DeepSeek",
+      "title": "DeepSeek-V4.1-Flash-1214 적용",
+      "date": "2026-12-14",
+      "file": "News/2026-12-14-deepseek-v41-flash-1214.html"
+    },
+    {
       "service": "Google",
       "title": "SynthID Detector C2PA 검증 추가",
       "date": "2026-12-11",
