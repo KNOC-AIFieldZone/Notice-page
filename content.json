@@ -205,6 +205,90 @@
   ],
   "news": [
     {
+      "service": "Gemini",
+      "title": "Workspace Studio 자동화 제어 확대",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-gemini-workspace-studio-approval-label-webhook.html"
+    },
+    {
+      "service": "Suno",
+      "title": "Suno v6.1 및 v6.1-wild 공개",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-suno-v61-and-v61-wild.html"
+    },
+    {
+      "service": "Sakana AI",
+      "title": "Sakana Code와 Fugu Max v2 공개",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-sakana-code-fugu-max-v2.html"
+    },
+    {
+      "service": "Runway",
+      "title": "Runway Dev Mirelo SFX 2.1 지원",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-runway-dev-mirelo-sfx-21.html"
+    },
+    {
+      "service": "PixVerse",
+      "title": "PixVerse V7 정식 공개",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-pixverse-v7-launch.html"
+    },
+    {
+      "service": "Perplexity",
+      "title": "Orchestrator API Gemini 4 Carbon 지원",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-perplexity-orchestrator-gemini-4-carbon.html"
+    },
+    {
+      "service": "MiniMax",
+      "title": "MiniMax M4 Highspeed API 공개",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-minimax-m4-highspeed-api.html"
+    },
+    {
+      "service": "Kling AI",
+      "title": "Kling 4.5 Preview 직접 제공",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-kling-ai-45-preview-direct-access.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini Live 에이전트 기능 강화",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-gemini-live-agent-upgrade.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini 개인 에이전트 공개",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-gemini-personal-agent.html"
+    },
+    {
+      "service": "ElevenLabs",
+      "title": "Eleven Dubbing v2.5 공개",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-elevenlabs-dubbing-v25.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude Code 2.1.347 기능 확장",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-claude-code-21347-eval-builder.html"
+    },
+    {
+      "service": "OpenAI",
+      "title": "ChatGPT Skydive 공개",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-openai-chatgpt-skydive.html"
+    },
+    {
+      "service": "OpenAI",
+      "title": "ChatGPT dot 이메일 기능 Plus 확대",
+      "date": "2026-12-15",
+      "file": "News/2026-12-15-openai-chatgpt-dot-email-plus.html"
+    },
+    {
       "service": "Runway",
       "title": "Runway Dev Kling 4.5 지원",
       "date": "2026-12-14",
@@ -253,24 +337,6 @@
       "file": "News/2026-12-11-xai-grok-bot-1111.html"
     },
     {
-      "service": "Gemini",
-      "title": "Gemini 연결 앱 확대",
-      "date": "2026-12-11",
-      "file": "News/2026-12-11-gemini-connected-apps-expansion.html"
-    },
-    {
-      "service": "Gemini",
-      "title": "Gemini 앱 플러그인 공개",
-      "date": "2026-12-11",
-      "file": "News/2026-12-11-gemini-app-plugins.html"
-    },
-    {
-      "service": "Gemini",
-      "title": "Gemini Transcribe 1 및 Live 1 공개",
-      "date": "2026-12-11",
-      "file": "News/2026-12-11-gemini-transcribe-1-live-1.html"
-    },
-    {
       "service": "OpenAI",
       "title": "GPT-6.3 Astra 공개",
       "date": "2026-12-11",
@@ -281,6 +347,24 @@
       "title": "GGUF 모델 로컬 미세조정 지원",
       "date": "2026-12-11",
       "file": "News/2026-12-11-unsloth-gguf-fine-tuning.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini Transcribe 1 및 Live 1 공개",
+      "date": "2026-12-11",
+      "file": "News/2026-12-11-gemini-transcribe-1-live-1.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini 연결 앱 확대",
+      "date": "2026-12-11",
+      "file": "News/2026-12-11-gemini-connected-apps-expansion.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini 앱 플러그인 공개",
+      "date": "2026-12-11",
+      "file": "News/2026-12-11-gemini-app-plugins.html"
     },
     {
       "service": "Cloudflare",
@@ -299,12 +383,6 @@
       "title": "ACE Music V1 Flash 공개",
       "date": "2026-12-11",
       "file": "News/2026-12-11-ace-music-v1-flash.html"
-    },
-    {
-      "service": "Gemini",
-      "title": "업무용 Gemini agent 글로벌 확대와 minis 프리뷰",
-      "date": "2026-12-09",
-      "file": "News/2026-12-09-gemini-agent-global-minis.html"
     },
     {
       "service": "Perplexity",
@@ -329,6 +407,12 @@
       "title": "Google Meet AI 회의록·전사 25개 언어 지원",
       "date": "2026-12-09",
       "file": "News/2026-12-09-gemini-meet-25-languages.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "업무용 Gemini agent 글로벌 확대와 minis 프리뷰",
+      "date": "2026-12-09",
+      "file": "News/2026-12-09-gemini-agent-global-minis.html"
     },
     {
       "service": "Meta AI",
@@ -4213,6 +4297,18 @@
     {
       "name": "Unsloth",
       "color": "#36c91c"
+    },
+    {
+      "name": "PixVerse",
+      "color": "#bf3e63"
+    },
+    {
+      "name": "Sakana AI",
+      "color": "#187c8a"
+    },
+    {
+      "name": "MiniMax",
+      "color": "#667f21"
     }
   ]
-}
+}
