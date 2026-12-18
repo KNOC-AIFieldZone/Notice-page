@@ -205,28 +205,70 @@
   ],
   "news": [
     {
-      "service": "Cohere",
-      "title": "Cohere Parse 5.1 공개",
-      "date": "2026-12-16",
-      "file": "News/2026-12-16-cohere-parse-51.html"
+      "service": "Suno",
+      "title": "Suno Spin 모바일 음악 제작 기능 공개",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-suno-spin-mobile-music-creation.html"
     },
     {
-      "service": "Meta AI",
-      "title": "Muse Video 2와 Muse Image 2 공개",
-      "date": "2026-12-16",
-      "file": "News/2026-12-16-meta-muse-video-2-image-2.html"
+      "service": "Replit",
+      "title": "Replit Cloud Agents에 Daybreak 보안 스캔 조기 접근",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-replit-cloud-agents-daybreak-security-scans.html"
     },
     {
-      "service": "Canva",
-      "title": "Canva Dream Lab 영상 생성과 모델 선택 확장",
-      "date": "2026-12-16",
-      "file": "News/2026-12-16-canva-dream-lab-video-models.html"
+      "service": "Mistral AI",
+      "title": "Mistral 5 Nano 및 Flash 프리뷰 공개",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-mistral-5-nano-flash-preview.html"
     },
     {
-      "service": "Notion AI",
-      "title": "Notion Custom Blocks 베타 공개",
-      "date": "2026-12-16",
-      "file": "News/2026-12-16-notion-custom-blocks-beta.html"
+      "service": "Google",
+      "title": "Google Chat AI 에이전트에 스트리밍과 세션 추가",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-google-chat-ai-agent-streaming-sessions.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini Titanium 사이버보안 모델 공개",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-gemini-titanium-cybersecurity-model.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini Notebook 몰입형 오디오 개요 베타 공개",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-gemini-notebook-immersive-audio-overviews.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini Live 1 및 Live Duplex 1 공개",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-gemini-live-1-duplex-1.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini for business를 Workspace Business 요금제로 확대",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-gemini-for-business-workspace-business-plans.html"
+    },
+    {
+      "service": "ElevenLabs",
+      "title": "ElevenCreative Flows 영상 편집과 대량 생성 확장",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-elevencreative-flows-video-batch-update.html"
+    },
+    {
+      "service": "ElevenLabs",
+      "title": "ElevenCreative Apps 공개",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-elevencreative-apps.html"
+    },
+    {
+      "service": "ElevenLabs",
+      "title": "Eleven Lipsync 모델 공개",
+      "date": "2026-12-17",
+      "file": "News/2026-12-17-elevenlabs-eleven-lipsync.html"
     },
     {
       "service": "ElevenLabs",
@@ -235,10 +277,16 @@
       "file": "News/2026-12-16-elevenlabs-voice-design-v4.html"
     },
     {
-      "service": "Google",
-      "title": "Google Flow 멀티샷 영상 에이전트 공개",
+      "service": "Notion AI",
+      "title": "Notion Custom Blocks 베타 공개",
       "date": "2026-12-16",
-      "file": "News/2026-12-16-google-flow-multishot-agent.html"
+      "file": "News/2026-12-16-notion-custom-blocks-beta.html"
+    },
+    {
+      "service": "Meta AI",
+      "title": "Muse Video 2와 Muse Image 2 공개",
+      "date": "2026-12-16",
+      "file": "News/2026-12-16-meta-muse-video-2-image-2.html"
     },
     {
       "service": "Google",
@@ -247,10 +295,28 @@
       "file": "News/2026-12-16-google-lyria-4-flow-music.html"
     },
     {
+      "service": "Google",
+      "title": "Google Flow 멀티샷 영상 에이전트 공개",
+      "date": "2026-12-16",
+      "file": "News/2026-12-16-google-flow-multishot-agent.html"
+    },
+    {
       "service": "Gemini",
       "title": "Gemini Decision 2 공개",
       "date": "2026-12-16",
       "file": "News/2026-12-16-gemini-decision-2.html"
+    },
+    {
+      "service": "Cohere",
+      "title": "Cohere Parse 5.1 공개",
+      "date": "2026-12-16",
+      "file": "News/2026-12-16-cohere-parse-51.html"
+    },
+    {
+      "service": "Canva",
+      "title": "Canva Dream Lab 영상 생성과 모델 선택 확장",
+      "date": "2026-12-16",
+      "file": "News/2026-12-16-canva-dream-lab-video-models.html"
     },
     {
       "service": "Gemini",
