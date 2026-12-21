@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>교육 자료 | AI Field</title>
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" type="image/png" href="./asset/knoc-favicon-transparent.png" />
+  <link rel="shortcut icon" type="image/png" href="./asset/knoc-favicon-transparent.png" />
+  <link rel="apple-touch-icon" href="./asset/knoc-favicon-transparent.png" />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --panel:rgba(255,255,255,.06);
+      --panel2:rgba(255,255,255,.10);
+      --text:rgba(255,255,255,.92);
+      --muted:rgba(255,255,255,.68);
+      --line:rgba(255,255,255,.14);
+      --field:rgba(2,6,23,.28);
+      --accent:#5eead4;
+      --accent-bg:rgba(94,234,212,.14);
+      --shadow:0 18px 55px rgba(0,0,0,.35);
+      --font:system-ui,-apple-system,Segoe UI,Roboto,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    }
+    @media(prefers-color-scheme:light){
+      :root{
+        --bg:#f6f7fb;
+        --panel:rgba(255,255,255,.8);
+        --panel2:#fff;
+        --text:rgba(17,24,39,.92);
+        --muted:rgba(17,24,39,.65);
+        --line:rgba(17,24,39,.12);
+        --field:rgba(248,250,252,.95);
+        --accent:#0f766e;
+        --accent-bg:rgba(13,148,136,.10);
+        --shadow:0 18px 55px rgba(17,24,39,.12);
+      }
+    }
+    *{box-sizing:border-box;}
+    body{
+      margin:0;min-height:100vh;color:var(--text);font-family:var(--font);
+      background:radial-gradient(900px 480px at 12% 0%,rgba(94,234,212,.14),transparent 60%),
+        radial-gradient(780px 420px at 90% 5%,rgba(96,165,250,.10),transparent 60%),var(--bg);
+    }
+    .wrap{max-width:1120px;margin:0 auto;padding:26px 34px 38px;}
+    header{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;padding:6px 2px 18px;}
+    .brandline{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+    .brand-home{display:inline-flex;align-items:center;gap:12px;text-decoration:none;}
+    .brandlogo{width:auto;height:48px;max-width:72vw;display:block;object-fit:contain;}
+    .brand-product-art{position:relative;width:100px;height:48px;overflow:hidden;flex:0 0 auto;}
+    .brand-product-image{position:absolute;top:0;right:0;width:auto;height:48px;max-width:none;display:block;}
+    h1{margin:0;font-size:20px;font-weight:950;letter-spacing:-.025em;}
+    .sub{margin:7px 0 0;color:var(--muted);font-size:13px;line-height:1.5;}
+    nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap;}
+    .btn{
+      appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+      min-height:36px;padding:8px 12px;border:1px solid var(--line);border-radius:11px;
+      background:var(--panel);color:var(--text);font:inherit;font-size:13px;font-weight:800;text-decoration:none;cursor:pointer;
+      white-space:nowrap;
+    }
+    .btn:hover{background:var(--panel2);}
+    .btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+    .btn:active{transform:translateY(1px);}
+    .btn.copy{background:var(--accent-bg);border-color:var(--accent);color:var(--text);}
+    .panel{border:1px solid var(--line);border-radius:18px;background:var(--panel);box-shadow:var(--shadow);}
+    .panel-hd{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px;border-bottom:1px solid var(--line);}
+    .panel-hd h2{margin:0;font-size:18px;letter-spacing:-.025em;}
+    #count{color:var(--muted);font-size:13px;white-space:nowrap;}
+    #prompt-list{display:grid;gap:12px;padding:18px;}
+    .empty{margin:0;padding:50px 16px;text-align:center;color:var(--muted);font-size:14px;}
+    .prompt-card{min-width:0;border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--field);}
+    .prompt-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;}
+    .prompt-head h3{min-width:0;overflow-wrap:anywhere;margin:0;font-size:16px;}
+    .prompt-text{white-space:pre-wrap;overflow-wrap:anywhere;max-height:340px;overflow:auto;margin:0;padding:14px;border:1px solid var(--line);
+      border-radius:10px;background:var(--panel);color:var(--text);font-family:var(--font);font-size:14px;line-height:1.75;}
+    .prompt-text:focus-visible{outline:2px solid var(--accent);}
+    .copy-status{color:var(--muted);font-size:12px;margin:8px 0 0;min-height:1.4em;line-height:1.4;}
+    @media(max-width:720px){
+      header{align-items:flex-start;flex-direction:column;}
+      .wrap{padding:20px 16px 28px;}
+      .brandlogo{height:44px;}
+      .brand-product-art{width:92px;height:44px;}
+      .brand-product-image{height:44px;}
+      .panel-hd{padding:15px;}
+      #prompt-list{padding:12px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="brandline">
+          <a class="brand-home" href="./index.html" aria-label="AI Field 홈">
+            <img class="brandlogo" src="./asset/knoc-logo-header-v2.png" alt="KNOC">
+            <span class="brand-product-art" aria-hidden="true"><img class="brand-product-image" src="./asset/ai-field-lockup-v2.png" alt=""></span>
+          </a>
+          <h1>교육 자료</h1>
+        </div>
+        <p class="sub">교육 실습에 필요한 프롬프트를 복사해 사용하세요.</p>
+      </div>
+      <nav aria-label="주요 메뉴"><a class="btn" href="./index.html">Home</a></nav>
+    </header>
+    <main class="panel" aria-labelledby="list-title">
+      <div class="panel-hd">
+        <h2 id="list-title">실습 프롬프트</h2>
+        <span id="count"></span>
+      </div>
+      <div id="prompt-list"></div>
+    </main>
+  </div>
+  <script>
+    // 교육 자료는 아래 배열에 제목과 원문을 담아 관리합니다.
+    const prompts = [];
+
+    async function copyPrompt(value){
+      if(navigator.clipboard && typeof navigator.clipboard.writeText === "function"){
+        try{
+          await navigator.clipboard.writeText(value);
+          return true;
+        }catch(error){
+          // Clipboard API 사용 불가 시 대체 복사 방식 시도
+        }
+      }
+      const field=document.createElement("textarea");
+      field.value=value;
+      field.setAttribute("readonly","");
+      field.style.cssText="position:fixed;left:0;top:0;opacity:0;pointer-events:none;";
+      const active=document.activeElement;
+      document.body.appendChild(field);
+      try{
+        field.select();
+        field.setSelectionRange(0,field.value.length);
+        return document.execCommand("copy")===true;
+      }catch(error){
+        return false;
+      }finally{
+        field.remove();
+        if(active && typeof active.focus==="function") active.focus();
+      }
+    }
+
+    const list=document.getElementById("prompt-list");
+    document.getElementById("count").textContent=prompts.length+"개";
+    if(prompts.length===0){
+      const empty=document.createElement("p");
+      empty.className="empty";
+      empty.textContent="등록된 교육 자료가 없습니다.";
+      list.appendChild(empty);
+    }
+    prompts.forEach((item)=>{
+      const card=document.createElement("article");
+      card.className="prompt-card";
+      const head=document.createElement("div");
+      head.className="prompt-head";
+      const title=document.createElement("h3");
+      title.textContent=item.title;
+      const button=document.createElement("button");
+      button.className="btn copy";
+      button.type="button";
+      button.textContent="프롬프트 복사";
+      button.setAttribute("aria-label",item.title+" 프롬프트 복사");
+      const content=document.createElement("pre");
+      content.className="prompt-text";
+      content.tabIndex=0;
+      content.textContent=item.prompt;
+      const status=document.createElement("p");
+      status.className="copy-status";
+      status.setAttribute("role","status");
+      button.addEventListener("click",async()=>{
+        status.textContent="";
+        if(await copyPrompt(item.prompt)){
+          status.textContent="프롬프트를 복사했습니다.";
+        }else{
+          status.textContent="자동 복사가 되지 않았습니다. 위 프롬프트를 직접 선택해 복사해 주세요.";
+        }
+      });
+      head.append(title,button);
+      card.append(head,content,status);
+      list.appendChild(card);
+    });
+  </script>
+</body>
+</html>
