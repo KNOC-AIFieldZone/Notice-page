@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "timeZone": "Asia/Seoul",
+  "lastCompleted": {
+    "throughDate": "2026-12-20",
+    "verifiedCommit": "a83a27b9f4c1ca4bd174f9a05601fbdb3495f532",
+    "publishedCount": 10
+  },
+  "pendingReport": null,
+  "skippedAnnouncements": []
+}
