@@ -205,6 +205,66 @@
   ],
   "news": [
     {
+      "service": "Perplexity",
+      "title": "Perplexity Orchestrator API 이미지·영상 생성 지원",
+      "date": "2026-12-20",
+      "file": "News/2026-12-20-perplexity-orchestrator-image-video.html"
+    },
+    {
+      "service": "Perplexity",
+      "title": "Perplexity API에 Gemini Helium 추가",
+      "date": "2026-12-19",
+      "file": "News/2026-12-19-perplexity-gemini-helium-api.html"
+    },
+    {
+      "service": "Google",
+      "title": "Google Workspace MCP·CLI 작업 및 채팅 기능 확대",
+      "date": "2026-12-19",
+      "file": "News/2026-12-19-workspace-mcp-cli-tasks-chat.html"
+    },
+    {
+      "service": "Google",
+      "title": "Google Vids 지역별 AI 음성 186개 추가",
+      "date": "2026-12-19",
+      "file": "News/2026-12-19-google-vids-regional-voices.html"
+    },
+    {
+      "service": "Gemini",
+      "title": "Gemini Helium 고속 AI 모델 공개",
+      "date": "2026-12-19",
+      "file": "News/2026-12-19-gemini-helium.html"
+    },
+    {
+      "service": "xAI",
+      "title": "Grok Bot 저장형 스킬·Teams 채널 자동화 확대",
+      "date": "2026-12-18",
+      "file": "News/2026-12-18-grok-bot-skills-teams-channels.html"
+    },
+    {
+      "service": "OpenAI",
+      "title": "GPT-Live-1.2 실시간 영상·음성 모델 공개",
+      "date": "2026-12-18",
+      "file": "News/2026-12-18-gpt-live-12-full-duplex-video.html"
+    },
+    {
+      "service": "Google",
+      "title": "Google Vids 문서·PDF 영상 생성 옵션 확대",
+      "date": "2026-12-18",
+      "file": "News/2026-12-18-google-vids-docs-pdf-customization.html"
+    },
+    {
+      "service": "Gemma",
+      "title": "EmbeddingGemma for Biomedicine 공개",
+      "date": "2026-12-18",
+      "file": "News/2026-12-18-embeddinggemma-biomedicine.html"
+    },
+    {
+      "service": "ChatGPT",
+      "title": "ChatGPT for Marketing 플러그인 공개",
+      "date": "2026-12-18",
+      "file": "News/2026-12-18-chatgpt-for-marketing-plugin.html"
+    },
+    {
       "service": "Suno",
       "title": "Suno Spin 모바일 음악 제작 기능 공개",
       "date": "2026-12-17",
