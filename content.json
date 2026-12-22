@@ -205,6 +205,126 @@
   ],
   "news": [
     {
+      "service": "Vercel",
+      "title": "Vercel AI Gateway에 Deepgram 음성 모델 6종 추가",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-vercel-deepgram-audio.html"
+    },
+    {
+      "service": "Vercel",
+      "title": "Vercel AI Gateway, Claude 5.6 모델 일괄 처리 지원",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-vercel-claude-5-6-batch.html"
+    },
+    {
+      "service": "Subquadratic",
+      "title": "SubQ Savant 1.5 공개, 장시간 코딩 작업 개선",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-subq-savant-1-5.html"
+    },
+    {
+      "service": "Runway",
+      "title": "Runway Dev의 Muse Video 2에 영상·음성 참조 추가",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-runway-muse-video-2-references.html"
+    },
+    {
+      "service": "Runway",
+      "title": "Runway Dev에 Tripo H3.5 기반 3D 모델 생성 추가",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-runway-tripo-h3-5.html"
+    },
+    {
+      "service": "OpenClaw",
+      "title": "OpenClaw에 원래 대화에서 분기하는 보조 채팅 추가",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-openclaw-side-chat.html"
+    },
+    {
+      "service": "OpenClaw",
+      "title": "OpenClaw 베타, 모델 사용 한도 도달 시 다른 모델로 작업 이어가기 지원",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-openclaw-model-fallback.html"
+    },
+    {
+      "service": "OpenAI",
+      "title": "OpenAI, Daybreak Red에 GPT-6.2 Cyber 도입",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-openai-gpt-6-2-cyber.html"
+    },
+    {
+      "service": "OpenAI",
+      "title": "OpenAI Voyager에서 GPT-Ada 제한 공개",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-openai-voyager-gpt-ada.html"
+    },
+    {
+      "service": "Lovable",
+      "title": "Lovable 앱에 Holded 회계·고객 관리 연동 추가",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-lovable-holded.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Google Cloud에서 Claude Opus 5.6 고속 모드 지원",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-claude-opus-5-6-google-cloud-fast.html"
+    },
+    {
+      "service": "Copilot",
+      "title": "GitHub Copilot에 GPT-Ada 비공개 프리뷰 추가",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-github-copilot-gpt-ada.html"
+    },
+    {
+      "service": "Copilot",
+      "title": "GitHub Copilot CLI 프리뷰에 커넥터 스킬과 Flex 요금 옵션 추가",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-github-copilot-cli-skills-flex.html"
+    },
+    {
+      "service": "CreateVision AI",
+      "title": "CreateVision AI, OmniHuman 2.0 기반 아바타 영상 생성 지원",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-createvision-omnihuman-2.html"
+    },
+    {
+      "service": "commercetools",
+      "title": "commercetools 상품 정보 개선 에이전트 정식 출시",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-commercetools-product-enrichment-agent.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude Opus 5.6과 Sonnet 5.6 공개",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-claude-opus-sonnet-5-6.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude Duet 모델과 추론 강도 선택 지원",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-claude-duet-model-effort.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude API, 5.6 모델에서 구조화 출력 실패 사유 제공",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-claude-structured-outputs-v2.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude Admin API에 교육 수강·이수 내역 조회 추가",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-claude-academy-admin-api.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude 3D Builds 베타 공개",
+      "date": "2026-12-21",
+      "file": "News/2026-12-21-claude-3d-builds.html"
+    },
+    {
       "service": "Perplexity",
       "title": "Perplexity Orchestrator API 이미지·영상 생성 지원",
       "date": "2026-12-20",
@@ -4483,6 +4603,18 @@
     {
       "name": "MiniMax",
       "color": "#667f21"
+    },
+    {
+      "name": "Subquadratic",
+      "color": "#0b578c"
+    },
+    {
+      "name": "CreateVision AI",
+      "color": "#ae2676"
+    },
+    {
+      "name": "commercetools",
+      "color": "#5546b5"
     }
   ]
 }
