@@ -6,6 +6,286 @@
     "verifiedCommit": "a83a27b9f4c1ca4bd174f9a05601fbdb3495f532",
     "publishedCount": 10
   },
-  "pendingReport": null,
-  "skippedAnnouncements": []
+  "pendingReport": {
+    "fromDate": "2026-12-21",
+    "throughDate": "2026-12-21",
+    "startKst": "2026-12-21T00:00:00+09:00",
+    "endKst": "2026-12-21T23:59:59+09:00",
+    "verifiedCommit": "474fcbdc7c629b69ea99af869a4b8243d6b8dd69",
+    "publishedCount": 20,
+    "cards": [
+      {
+        "title": "OpenAI Voyager에서 GPT-Ada 제한 공개",
+        "source": "https://openai.com/index/voyager/",
+        "file": "News/2026-12-21-openai-voyager-gpt-ada.html",
+        "publishedKst": "2026-12-21T23:00:00+09:00",
+        "timeSource": "https://openai.com/news/rss.xml"
+      },
+      {
+        "title": "OpenAI, Daybreak Red에 GPT-6.2 Cyber 도입",
+        "source": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "file": "News/2026-12-21-openai-gpt-6-2-cyber.html",
+        "publishedKst": "2026-12-21T09:00:00+09:00",
+        "timeSource": "https://openai.com/news/rss.xml"
+      },
+      {
+        "title": "Claude Opus 5.6과 Sonnet 5.6 공개",
+        "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "file": "News/2026-12-21-claude-opus-sonnet-5-6.html",
+        "publishedKst": "2026-12-21T09:00:00+09:00",
+        "timeSource": "https://platform.claude.com/docs/en/release-notes/feed.xml"
+      },
+      {
+        "title": "Claude 3D Builds 베타 공개",
+        "source": "https://claude.com/changelog/design-3d-parts-in-claude",
+        "file": "News/2026-12-21-claude-3d-builds.html",
+        "officialDate": "2026-12-21"
+      },
+      {
+        "title": "Claude Duet 모델과 추론 강도 선택 지원",
+        "source": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+        "file": "News/2026-12-21-claude-duet-model-effort.html",
+        "officialDate": "2026-12-21"
+      },
+      {
+        "title": "Claude Admin API에 교육 수강·이수 내역 조회 추가",
+        "source": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
+        "file": "News/2026-12-21-claude-academy-admin-api.html",
+        "publishedKst": "2026-12-21T09:00:00+09:00",
+        "timeSource": "https://platform.claude.com/docs/en/release-notes/feed.xml"
+      },
+      {
+        "title": "Google Cloud에서 Claude Opus 5.6 고속 모드 지원",
+        "source": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-anthropic-managed",
+        "file": "News/2026-12-21-claude-opus-5-6-google-cloud-fast.html",
+        "publishedKst": "2026-12-21T09:00:00+09:00",
+        "timeSource": "https://platform.claude.com/docs/en/release-notes/feed.xml"
+      },
+      {
+        "title": "Claude API, 5.6 모델에서 구조화 출력 실패 사유 제공",
+        "source": "https://claude.com/changelog/structured-outputs-v2",
+        "file": "News/2026-12-21-claude-structured-outputs-v2.html",
+        "publishedKst": "2026-12-21T09:00:00+09:00",
+        "timeSource": "https://platform.claude.com/docs/en/release-notes/feed.xml"
+      },
+      {
+        "title": "GitHub Copilot에 GPT-Ada 비공개 프리뷰 추가",
+        "source": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+        "file": "News/2026-12-21-github-copilot-gpt-ada.html",
+        "publishedKst": "2026-12-21T23:43:59+09:00"
+      },
+      {
+        "title": "GitHub Copilot CLI 프리뷰에 커넥터 스킬과 Flex 요금 옵션 추가",
+        "source": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-0",
+        "file": "News/2026-12-21-github-copilot-cli-skills-flex.html",
+        "publishedKst": "2026-12-21T11:53:18+09:00"
+      },
+      {
+        "title": "Runway Dev의 Muse Video 2에 영상·음성 참조 추가",
+        "source": "https://docs.dev.runwayml.com/changelog/#2026-12-21-muse-video-2-reference-videos-and-audio",
+        "file": "News/2026-12-21-runway-muse-video-2-references.html",
+        "publishedKst": "2026-12-21T09:00:00+09:00",
+        "timeSource": "https://docs.dev.runwayml.com/changelog.xml"
+      },
+      {
+        "title": "Runway Dev에 Tripo H3.5 기반 3D 모델 생성 추가",
+        "source": "https://docs.dev.runwayml.com/changelog/#2026-12-21-tripo-h3-5-on-runway-dev",
+        "file": "News/2026-12-21-runway-tripo-h3-5.html",
+        "publishedKst": "2026-12-21T09:00:00+09:00",
+        "timeSource": "https://docs.dev.runwayml.com/changelog.xml"
+      },
+      {
+        "title": "Lovable 앱에 Holded 회계·고객 관리 연동 추가",
+        "source": "https://docs.lovable.dev/changelog#connect-your-app-to-holded",
+        "file": "News/2026-12-21-lovable-holded.html",
+        "publishedKst": "2026-12-21T06:50:27+09:00",
+        "timeSource": "https://docs.lovable.dev/changelog/rss.xml"
+      },
+      {
+        "title": "CreateVision AI, OmniHuman 2.0 기반 아바타 영상 생성 지원",
+        "source": "https://createvision.ai/changelog#omnihuman-2-avatar",
+        "file": "News/2026-12-21-createvision-omnihuman-2.html",
+        "officialDate": "2026-12-21"
+      },
+      {
+        "title": "commercetools 상품 정보 개선 에이전트 정식 출시",
+        "source": "https://docs.commercetools.com/merchant-center/releases/2026-12-21-product-enrichment-agent-is-now-generally-available",
+        "file": "News/2026-12-21-commercetools-product-enrichment-agent.html",
+        "officialDate": "2026-12-21"
+      },
+      {
+        "title": "OpenClaw에 원래 대화에서 분기하는 보조 채팅 추가",
+        "source": "https://docs.openclaw.ai/releases/2026.12.17",
+        "file": "News/2026-12-21-openclaw-side-chat.html",
+        "publishedKst": "2026-12-21T20:27:51+09:00",
+        "timeSource": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17"
+      },
+      {
+        "title": "OpenClaw 베타, 모델 사용 한도 도달 시 다른 모델로 작업 이어가기 지원",
+        "source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3",
+        "file": "News/2026-12-21-openclaw-model-fallback.html",
+        "publishedKst": "2026-12-21T17:31:10+09:00"
+      },
+      {
+        "title": "SubQ Savant 1.5 공개, 장시간 코딩 작업 개선",
+        "source": "https://subq.ai/subq-savant-1-5",
+        "file": "News/2026-12-21-subq-savant-1-5.html",
+        "officialDate": "2026-12-21"
+      },
+      {
+        "title": "Vercel AI Gateway에 Deepgram 음성 모델 6종 추가",
+        "source": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+        "file": "News/2026-12-21-vercel-deepgram-audio.html",
+        "publishedKst": "2026-12-21T09:00:00+09:00"
+      },
+      {
+        "title": "Vercel AI Gateway, Claude 5.6 모델 일괄 처리 지원",
+        "source": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+        "file": "News/2026-12-21-vercel-claude-5-6-batch.html",
+        "publishedKst": "2026-12-21T09:00:00+09:00"
+      }
+    ],
+    "checkedServices": [
+      "OpenAI / ChatGPT",
+      "Google / Gemini",
+      "Claude / Anthropic",
+      "Perplexity",
+      "xAI / Grok",
+      "ElevenLabs",
+      "Flowith",
+      "Genspark",
+      "Notion AI",
+      "Poe",
+      "Character AI",
+      "Cursor",
+      "Suno",
+      "Runway",
+      "HeyGen",
+      "Lilys AI / Readray",
+      "Skywork",
+      "Manus",
+      "Canva AI",
+      "Gemini Notebook / NotebookLM",
+      "DeepSeek",
+      "Midjourney",
+      "Replit",
+      "Gamma",
+      "InlineAI"
+    ],
+    "verification": {
+      "remoteMainVerified": true,
+      "changedFileCount": 21,
+      "newsBefore": 657,
+      "newsAfter": 677,
+      "originalNoticesPreserved": 16,
+      "otherFieldsPreserved": true,
+      "existingNewsPreserved": true,
+      "htmlVerified": 20,
+      "newServiceTags": [
+        "CreateVision AI",
+        "commercetools",
+        "Subquadratic"
+      ]
+    },
+    "exclusions": [
+      "ElevenLabs Academy 교육 과정, Google A2UI 사용법, OpenAI 연구·게임 개발 사례 제외",
+      "SubQ Savant 1.5의 Vercel 제공은 모델 출시 카드로 통합"
+    ],
+    "coverageLimits": [
+      "InlineAI 변경 기록은 비공개로 본문 확인 불가. 공식 블로그·YouTube·공개 계정 확인.",
+      "Poe 블로그는 로그인으로 연결되어 공개 Creator 변경 기록과 공식 계정 확인. 일부 공식 영상·소셜 채널은 공개 검색 범위만 확인.",
+      "예약 설정 전의 별도 패스 목록은 원격 상태에 없어 저장소에 남은 게시 및 패스 기록만 대조."
+    ],
+    "unverified": [
+      {
+        "topic": "Copilot CLI 1.0.130-1",
+        "reason": "수정 및 변경이라는 설명뿐이어서 추가 기능 검증 불가",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-1"
+      },
+      {
+        "topic": "Codex CLI 0.180.0 alpha.12~16",
+        "reason": "릴리스 본문에 구체적인 기능 설명 없음",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16"
+      }
+    ],
+    "nextReviewKst": [
+      {
+        "publishedKst": "2026-12-22T00:48:34+09:00",
+        "topic": "Perplexity Agent API의 Hydra 1 Flash 적용",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog/rss.xml"
+      },
+      {
+        "publishedKst": "2026-12-22T02:00:00+09:00",
+        "topic": "Google Ask Advisor의 Google Trends 연동",
+        "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/"
+      },
+      {
+        "publishedKst": "2026-12-22T02:23:10+09:00",
+        "topic": "Perplexity Search API 개선",
+        "url": "https://community.perplexity.ai/t/today-we-re-releasing-improvements-to-the-perplexity-search-api-resulting-in-faster-and-more-accurate-search/7132"
+      },
+      {
+        "publishedKst": "2026-12-22T03:30:00+09:00",
+        "topic": "Suno Studio 2.1",
+        "url": "https://suno.com/release-notes"
+      },
+      {
+        "publishedKst": "2026-12-22T04:15:00+09:00",
+        "topic": "FASHN Agent 영상 프레임 보간",
+        "url": "https://fashn.ai/changelog/app-fashn-agent-frame-interpolation"
+      },
+      {
+        "publishedKst": "2026-12-22T07:11:32+09:00",
+        "topic": "Lovable 신규 커넥터와 Gemini Helium",
+        "url": "https://docs.lovable.dev/changelog/rss.xml"
+      },
+      {
+        "publishedKst": "2026-12-22T08:20:44+09:00",
+        "topic": "Perplexity API Claude 5.6 연동",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog/rss.xml"
+      }
+    ],
+    "failures": [],
+    "completionEligible": true,
+    "requiresSuccessfulReport": true,
+    "completionNote": "지정 서비스 25개를 모두 개별 조사하고 공개된 공식 대체 출처까지 확인함. 다음 실행에서 동일 기간과 SHA의 보고 성공 확인 전까지 lastCompleted 유지."
+  },
+  "skippedAnnouncements": [
+    {
+      "date": "2026-12-21",
+      "url": "https://elevenlabs.io/blog/elevenlabs-academy",
+      "topic": "ElevenLabs Academy 공개",
+      "reason": "음성 에이전트 제작 교육 과정으로 제품 기능 발표가 아님"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "topic": "GPT-Ada 물리학 연구 사례",
+      "reason": "연구 활용 사례이며 모델 공개는 Voyager 카드에 반영"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "topic": "GPT-Ada 게임 개발 시연",
+      "reason": "활용 사례이며 별도 제품 발표가 아님"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "topic": "A2UI와 결정 모델 사용법",
+      "reason": "기존 실험용 SDK의 예제와 사용법 소개"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+      "topic": "Vercel AI Gateway의 SubQ Savant 1.5 지원",
+      "reason": "같은 모델의 출시와 제공 경로를 Subquadratic 카드에 통합"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "https://claude.com/changelog/better-time-estimates",
+      "topic": "Claude 5.6의 예상 작업 시간 개선",
+      "reason": "신규 모델의 부수적 개선으로 별도 카드에서 제외"
+    }
+  ]
 }
