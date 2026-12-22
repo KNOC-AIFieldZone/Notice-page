@@ -61,7 +61,21 @@
     .btn:hover{background:var(--panel2);}
     .btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
     .btn:active{transform:translateY(1px);}
-    .btn.copy{background:var(--accent-bg);border-color:var(--accent);color:var(--text);}
+    .btn.copy{
+      width:42px;height:40px;min-height:40px;flex-shrink:0;padding:0;
+      background:var(--accent-bg);border-color:rgba(13,148,136,.35);
+      color:var(--text);font-size:22px;line-height:1;
+    }
+    .btn.copy:hover{border-color:var(--accent);background:var(--panel2);}
+    #copy-toast{
+      position:fixed;left:50%;bottom:28px;z-index:10;
+      transform:translateX(-50%);max-width:calc(100vw - 32px);
+      padding:12px 21px;border-radius:12px;color:#fff;background:#0f766e;
+      box-shadow:0 10px 30px rgba(0,0,0,.22);font-size:14px;font-weight:800;
+      line-height:1.4;text-align:center;pointer-events:none;
+    }
+    #copy-toast[hidden]{display:none;}
+    #copy-toast.is-error{background:#b45309;}
     .panel{border:1px solid var(--line);border-radius:18px;background:var(--panel);box-shadow:var(--shadow);}
     .panel-hd{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px;border-bottom:1px solid var(--line);}
     .panel-hd h2{margin:0;font-size:18px;letter-spacing:-.025em;}
@@ -71,10 +85,9 @@
     .prompt-card{min-width:0;border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--field);}
     .prompt-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;}
     .prompt-head h3{min-width:0;overflow-wrap:anywhere;margin:0;font-size:16px;}
-    .prompt-text{white-space:pre-wrap;overflow-wrap:anywhere;max-height:340px;overflow:auto;margin:0;padding:14px;border:1px solid var(--line);
-      border-radius:10px;background:var(--panel);color:var(--text);font-family:var(--font);font-size:14px;line-height:1.75;}
-    .prompt-text:focus-visible{outline:2px solid var(--accent);}
-    .copy-status{color:var(--muted);font-size:12px;margin:8px 0 0;min-height:1.4em;line-height:1.4;}
+    .prompt-text{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:2px 0 0;
+      color:var(--text);font-family:var(--font);font-size:15px;line-height:1.75;}
+    .prompt-text:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:3px;}
     @media(max-width:720px){
       header{align-items:flex-start;flex-direction:column;}
       .wrap{padding:20px 16px 28px;}
@@ -179,9 +192,21 @@
       <div id="prompt-list"></div>
     </main>
   </div>
+  <div id="copy-toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
   <script>
-    // 교육 자료는 아래 배열에 제목과 원문을 담아 관리합니다.
-    const prompts = [];
+    // 교육 자료는 제공받은 프롬프트 원문을 순서대로 보관합니다.
+    const prompts = [
+  "안녕 제미나이! 나는 오늘 너와 함께 나만의 미래 직업을 설계하려고 해. 내 진로 멘토가 되어 반갑게 인사하고, 첫 질문 준비가 되었는지 물어봐 줘.",
+  "[역할] 너는 15년 경력 커리어 코치야.\n[과제] 내 성격은 [빈칸]하고 [빈칸]하며 [빈칸]을 잘하고 [빈칸]은 부족해. 나에게 맞는 직업을 찾아줘.\n[조건] 고등학생 눈높이로 한 번에 1개씩 질문해 줘.\n[형식] 마지막엔 3줄 요약 표로 보여줘.",
+  "너는 청소년 진로 심리 상담사야. 내가 시간 가는 줄 모르고 몰입하는 활동과 강점을 찾기 위해 한 번에 한 가지씩 5개의 질문을 해줘. 5번째 답변이 끝나면 나의 핵심 강점 키워드 3가지를 해시태그로 정리해 줘.",
+  "내 강점 키워드는 [#분석력 / #공감능력 / #기획력]이야. 내가 학교 동아리에서 친구들의 의견을 모아 축제를 기획했던 경험을 바탕으로, 나를 표현하는 멋진 자기소개 한 줄 슬로건 3가지를 만들어 줘.",
+  "내 강점 키워드 [#분석력 / #공감능력] 와 관심분야 [스포츠 / IT] 를 결합해 진출할 수 있는 유망직업 5가지를 추천해 줘.\n직업명, 핵심 직무, 필요 역량, 향후 5년 전망을 표로 정리해 줘.",
+  "내가 선택한 [관심 직업명]의 업무 중 향후 5년 내 AI가 자동화할 업무 3가지와, 인간 전문가가 반드시 주도해야 할 창의적 업무 3가지를 비교해서 알려줘.",
+  "기존의 [관심 직업명]에 생성형 AI 기술을 융합해 세상에 없던 새로운 미래 직업을 창조해 줘. 매력적인 신직업 이름 3가지와 각각 어떤 가치를 창출하는지 설명해 줘.",
+  "지금부터 롤플레잉을 시작하자. 나는 2035년의 [AI 융합 신직업명]이고 너는 내 수석 파트너야. 오늘 나에게 닥친 긴급 프로젝트 상황 1가지를 제시해 줘. 내가 해결책을 답변하면 냉철하게 피드백해 줘.",
+  "학생 신분으로 2주 안에 완성할 수 있는 [AI 융합 신직업명] 관련 미니 포트폴리오 프로젝트 아이디어 3가지를 제안해 줘. 각 프로젝트의 주제, 사용할 AI 도구, 기대 결과물을 구체적으로 알려줘.",
+  "오늘 나눈 대화를 종합해 내가 [AI 융합 신직업명]으로 성장하기 위한 3개월 실천 로드맵을 짜줘. 마지막으로 내 미래 명함에 새길 핵심 비전 문구와 직함을 멋지게 디자인해 줘."
+];
 
     async function copyPrompt(value){
       if(navigator.clipboard && typeof navigator.clipboard.writeText === "function"){
@@ -210,6 +235,20 @@
       }
     }
 
+
+    const toast=document.getElementById("copy-toast");
+    let toastTimer;
+    function showCopyToast(message, isError=false){
+      clearTimeout(toastTimer);
+      toast.textContent=message;
+      toast.classList.toggle("is-error",isError);
+      toast.hidden=false;
+      toastTimer=setTimeout(()=>{
+        toast.hidden=true;
+        toast.textContent="";
+      },isError?3000:1000);
+    }
+
     const list=document.getElementById("prompt-list");
     document.getElementById("count").textContent=prompts.length+"개";
     if(prompts.length===0){
@@ -218,35 +257,32 @@
       empty.textContent="등록된 교육 자료가 없습니다.";
       list.appendChild(empty);
     }
-    prompts.forEach((item)=>{
+    prompts.forEach((prompt,index)=>{
       const card=document.createElement("article");
       card.className="prompt-card";
       const head=document.createElement("div");
       head.className="prompt-head";
       const title=document.createElement("h3");
-      title.textContent=item.title;
+      title.textContent="프롬프트 "+(index+1);
       const button=document.createElement("button");
       button.className="btn copy";
       button.type="button";
-      button.textContent="프롬프트 복사";
-      button.setAttribute("aria-label",item.title+" 프롬프트 복사");
+      button.textContent="📋";
+      button.title="프롬프트 복사";
+      button.setAttribute("aria-label","프롬프트 "+(index+1)+" 복사");
       const content=document.createElement("pre");
       content.className="prompt-text";
       content.tabIndex=0;
-      content.textContent=item.prompt;
-      const status=document.createElement("p");
-      status.className="copy-status";
-      status.setAttribute("role","status");
+      content.textContent=prompt;
       button.addEventListener("click",async()=>{
-        status.textContent="";
-        if(await copyPrompt(item.prompt)){
-          status.textContent="프롬프트를 복사했습니다.";
+        if(await copyPrompt(prompt)){
+          showCopyToast("복사되었습니다");
         }else{
-          status.textContent="자동 복사가 되지 않았습니다. 위 프롬프트를 직접 선택해 복사해 주세요.";
+          showCopyToast("복사하지 못했습니다. 프롬프트를 직접 선택해 복사해 주세요.",true);
         }
       });
       head.append(title,button);
-      card.append(head,content,status);
+      card.append(head,content);
       list.appendChild(card);
     });
   </script>
