@@ -6,7 +6,342 @@
     "verifiedCommit": "474fcbdc7c629b69ea99af869a4b8243d6b8dd69",
     "publishedCount": 20
   },
-  "pendingReport": null,
+  "pendingReport": {
+    "fromDate": "2026-12-22",
+    "throughDate": "2026-12-22",
+    "startKst": "2026-12-22T00:00:00+09:00",
+    "endKst": "2026-12-22T23:59:59+09:00",
+    "verifiedCommit": "8ec436914e33717cbc256411560ec76c10dacb29",
+    "publishedCount": 27,
+    "cards": [
+      {
+        "title": "ChatGPT의 dot, 회의 중 질의응답과 후속 작업 지원",
+        "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "file": "News/2026-12-22-chatgpt-dot-meetings.html",
+        "officialDate": "2026-12-22"
+      },
+      {
+        "title": "Google Analytics의 Ask Advisor에 Google Trends 연동",
+        "source": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+        "file": "News/2026-12-22-google-analytics-ask-advisor-trends.html",
+        "publishedKst": "2026-12-22T02:00:00+09:00",
+        "timeSource": "https://blog.google/rss/"
+      },
+      {
+        "title": "Google Cloud AlloyDB의 AI 쿼리 최적화 기능 정식 출시",
+        "source": "https://docs.cloud.google.com/alloydb/docs/release-notes#December_22_2026",
+        "file": "News/2026-12-22-google-alloydb-ai-functions.html",
+        "publishedKst": "2026-12-22T17:00:00+09:00",
+        "timeSource": "https://docs.cloud.google.com/feeds/alloydb-release-notes.xml",
+        "additionalSources": [
+          {
+            "source": "https://docs.cloud.google.com/alloydb/docs/ai/accelerate-queries-optimized-functions"
+          }
+        ]
+      },
+      {
+        "title": "Claude 프로젝트 간 메시지 전송 베타 공개",
+        "source": "https://claude.com/changelog/projects-can-message-each-other",
+        "file": "News/2026-12-22-claude-project-messaging.html",
+        "officialDate": "2026-12-22"
+      },
+      {
+        "title": "Claude API, 중단된 응답을 이어받는 기능 베타 공개",
+        "source": "https://platform.claude.com/docs/en/release-notes/overview#resumption",
+        "file": "News/2026-12-22-claude-resumable-messages.html",
+        "publishedKst": "2026-12-22T09:00:00+09:00",
+        "timeSource": "https://platform.claude.com/docs/en/release-notes/feed.xml"
+      },
+      {
+        "title": "Claude Tag API에 인증 정보와 도메인 관리 기능 추가",
+        "source": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains",
+        "file": "News/2026-12-22-claude-tag-bundle-api.html",
+        "publishedKst": "2026-12-22T09:00:00+09:00",
+        "timeSource": "https://platform.claude.com/docs/en/release-notes/feed.xml"
+      },
+      {
+        "title": "Claude Code 2.1.354, 5.6 모델과 커넥터 파일 전송 지원",
+        "source": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+        "file": "News/2026-12-22-claude-code-models-connector-files.html",
+        "publishedKst": "2026-12-22T04:35:06+09:00"
+      },
+      {
+        "title": "Perplexity Search API, 검색 정확도와 응답 속도 개선",
+        "source": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api",
+        "file": "News/2026-12-22-perplexity-search-api-fast.html",
+        "publishedKst": "2026-12-22T02:23:10+09:00",
+        "timeSource": "https://community.perplexity.ai/latest.rss"
+      },
+      {
+        "title": "Perplexity Agent API에 Hydra 1 Flash 기반 중간 추론 옵션 추가",
+        "source": "https://docs.perplexity.ai/docs/resources/changelog#december-2026-5",
+        "file": "News/2026-12-22-perplexity-hydra-flash-medium.html",
+        "publishedKst": "2026-12-22T00:48:34+09:00",
+        "timeSource": "https://docs.perplexity.ai/docs/resources/changelog/rss.xml"
+      },
+      {
+        "title": "Perplexity Agent·Orchestrator API에 Claude 5.6 추가",
+        "source": "https://docs.perplexity.ai/docs/resources/changelog#december-2026-4",
+        "file": "News/2026-12-22-perplexity-claude-5-6.html",
+        "publishedKst": "2026-12-22T08:20:44+09:00",
+        "timeSource": "https://docs.perplexity.ai/docs/resources/changelog/rss.xml"
+      },
+      {
+        "title": "Kimi K3.2 Flash 공개",
+        "source": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "file": "News/2026-12-22-kimi-k3-2-flash.html",
+        "officialDate": "2026-12-22"
+      },
+      {
+        "title": "HappyOyster 1.5 Adventure, 가상 세계 체험 시간과 조작 기능 확대",
+        "source": "https://platform.qianwenai.com/docs/changelog/models",
+        "file": "News/2026-12-22-qwen-happyoyster-adventure.html",
+        "officialDate": "2026-12-22"
+      },
+      {
+        "title": "Meta Muse Network, 개인 AI 에이전트 간 협업 지원",
+        "source": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "file": "News/2026-12-22-meta-muse-network.html",
+        "publishedKst": "2026-12-22T05:20:58+09:00"
+      },
+      {
+        "title": "Suno Studio 2.1, 영상 트랙과 보컬 음정 편집 지원",
+        "source": "https://suno.com/blog/studio-2-1",
+        "file": "News/2026-12-22-suno-studio-2-1.html",
+        "publishedKst": "2026-12-22T03:30:00+09:00",
+        "timeSource": "https://suno.com/blog/rss.xml"
+      },
+      {
+        "title": "FASHN Agent에 영상 프레임 보간 기능 추가",
+        "source": "https://fashn.ai/changelog/app-fashn-agent-frame-interpolation",
+        "file": "News/2026-12-22-fashn-video-frame-interpolation.html",
+        "publishedKst": "2026-12-22T04:15:00+09:00"
+      },
+      {
+        "title": "Lovable, 업무용 커넥터 3종과 Gemini Helium 지원",
+        "source": "https://docs.lovable.dev/changelog#dec-21-2026",
+        "file": "News/2026-12-22-lovable-connectors-gemini-helium.html",
+        "publishedKst": "2026-12-22T07:11:32+09:00",
+        "timeSource": "https://docs.lovable.dev/changelog/rss.xml"
+      },
+      {
+        "title": "Lovable 앱에 Claude Fable 5.2 추가",
+        "source": "https://docs.lovable.dev/changelog#dec-22-2026",
+        "file": "News/2026-12-22-lovable-claude-fable-5-2.html",
+        "publishedKst": "2026-12-22T20:15:05+09:00",
+        "timeSource": "https://docs.lovable.dev/changelog/rss.xml"
+      },
+      {
+        "title": "Kiro IDE 1.7.76, 대화 자동 요약 시점 설정 지원",
+        "source": "https://kiro.dev/changelog/ide/1-7-76/",
+        "file": "News/2026-12-22-kiro-ide-compaction-threshold.html",
+        "publishedKst": "2026-12-22T09:00:00+09:00",
+        "timeSource": "https://kiro.dev/changelog/feed.rss"
+      },
+      {
+        "title": "OpenCode 2.6.7, Persistent 모드 지원 확대와 대화 내보내기 추가",
+        "source": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+        "file": "News/2026-12-22-opencode-persistent-export.html",
+        "publishedKst": "2026-12-22T19:06:34+09:00"
+      },
+      {
+        "title": "OpenClaw 장기 지원 게이트웨이에 Google AI Ultra 로그인과 GPT-6.3 Astra 추가",
+        "source": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
+        "file": "News/2026-12-22-openclaw-gateway-google-ultra-astra.html",
+        "publishedKst": "2026-12-22T08:55:41+09:00"
+      },
+      {
+        "title": "GitHub Copilot에 Claude Opus 5.6과 Sonnet 5.6 정식 도입",
+        "source": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+        "file": "News/2026-12-22-github-copilot-claude-5-6.html",
+        "publishedKst": "2026-12-22T07:00:36+09:00",
+        "timeSource": "https://github.blog/changelog/feed/"
+      },
+      {
+        "title": "Microsoft Foundry에서 Claude Opus 5.6과 Sonnet 5.6 정식 제공",
+        "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-in-microsoft-foundry/4583401",
+        "file": "News/2026-12-22-microsoft-foundry-claude-5-6.html",
+        "publishedKst": "2026-12-22T04:39:04+09:00",
+        "timeSource": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog"
+      },
+      {
+        "title": "Amazon Bedrock과 Claude Platform on AWS에 Claude 5.6 추가",
+        "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+        "file": "News/2026-12-22-aws-bedrock-claude-5-6.html",
+        "publishedKst": "2026-12-22T00:00:00+09:00",
+        "timeSource": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+        "additionalSources": [
+          {
+            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+            "publishedKst": "2026-12-22T05:25:00+09:00"
+          }
+        ]
+      },
+      {
+        "title": "Amazon Bedrock에서 OpenAI Voyager의 GPT-Ada 제한 공개",
+        "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+        "file": "News/2026-12-22-aws-bedrock-voyager-gpt-ada.html",
+        "publishedKst": "2026-12-22T01:06:00+09:00",
+        "timeSource": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+      },
+      {
+        "title": "Amazon Bedrock에서 Daybreak Red의 GPT-6.2 Cyber 지원",
+        "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+        "file": "News/2026-12-22-aws-bedrock-daybreak-gpt-6-2-cyber.html",
+        "publishedKst": "2026-12-22T01:00:00+09:00",
+        "timeSource": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+      },
+      {
+        "title": "Amazon Connect Customer, AI 음성 상담 언어와 목소리 확대",
+        "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+        "file": "News/2026-12-22-amazon-connect-customer-voices.html",
+        "publishedKst": "2026-12-22T05:13:00+09:00",
+        "timeSource": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+        "additionalSources": [
+          {
+            "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+            "publishedKst": "2026-12-22T03:30:00+09:00"
+          }
+        ]
+      },
+      {
+        "title": "Claude Enterprise API, 월 마감 전 비용 조회 범위 확대",
+        "source": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product",
+        "file": "News/2026-12-22-claude-enterprise-cost-reports.html",
+        "publishedKst": "2026-12-22T09:00:00+09:00",
+        "timeSource": "https://platform.claude.com/docs/en/release-notes/feed.xml"
+      }
+    ],
+    "checkedServices": [
+      "OpenAI / ChatGPT",
+      "Google / Gemini",
+      "Claude / Anthropic",
+      "Perplexity",
+      "xAI / Grok",
+      "ElevenLabs",
+      "Flowith",
+      "Genspark",
+      "Notion AI",
+      "Poe",
+      "Character AI",
+      "Cursor",
+      "Suno",
+      "Runway",
+      "HeyGen",
+      "Lilys AI / Readray",
+      "Skywork",
+      "Manus",
+      "Canva AI",
+      "Gemini Notebook / NotebookLM",
+      "DeepSeek",
+      "Midjourney",
+      "Replit",
+      "Gamma",
+      "InlineAI"
+    ],
+    "additionalServices": [
+      "Kimi",
+      "Qwen",
+      "Meta AI",
+      "FASHN AI",
+      "Lovable",
+      "Kiro",
+      "OpenCode",
+      "OpenClaw",
+      "GitHub Copilot",
+      "Microsoft Foundry",
+      "AWS",
+      "Vercel",
+      "Mistral AI",
+      "Cohere",
+      "MiniMax",
+      "Hugging Face"
+    ],
+    "verification": {
+      "remoteMainVerified": true,
+      "changedFileCount": 28,
+      "newsBefore": 677,
+      "newsAfter": 704,
+      "originalNoticesPreserved": 16,
+      "otherFieldsPreserved": true,
+      "existingNewsPreserved": true,
+      "htmlVerified": 27,
+      "newServiceTags": [
+        "OpenCode",
+        "FASHN AI"
+      ],
+      "allChangedBlobsCompared": true,
+      "orderVerified": true
+    },
+    "exclusions": [
+      "OpenAI 사무소 개설, Mistral 연구팀 소식, ElevenLabs 사용법과 기금, Claude Code 2.1.355 안정화 제외",
+      "기존 Claude 3D Builds·Duet 등 같은 발표를 재게시하지 않음",
+      "AWS의 Claude GovCloud와 Amazon Connect 언어·목소리 관련 공지는 각각 관련 카드 한 건에 원문 두 개를 연결"
+    ],
+    "coverageLimits": [
+      "InlineAI의 비공개 변경 기록은 열람할 수 없어 공식 블로그와 공개 영상·계정으로 조사함.",
+      "Poe 블로그는 로그인으로 연결되어 공식 Creator 변경 기록과 공개 운영 계정을 확인함. 일부 영상과 소셜 게시물은 공개적으로 확인 가능한 범위만 확인함.",
+      "기존 게시·패스 대조 범위는 원격 저장소와 확인 가능한 실행 기록임."
+    ],
+    "unverified": [
+      {
+        "topic": "Microsoft Foundry GPT-Live-1.2",
+        "reason": "공식 글은 12월 18일, 공식 RSS는 22일 09:36:03 KST로 최초 발표일이 불분명함",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700"
+      },
+      {
+        "topic": "Codex CLI 0.180.0 alpha.18~26",
+        "reason": "버전만 기재되어 변경 기능 확인 불가",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26"
+      },
+      {
+        "topic": "Copilot CLI 1.0.130-3",
+        "reason": "수정 및 변경이라는 문구만 있어 새 기능 확인 불가",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-3"
+      }
+    ],
+    "nextReviewKst": [
+      {
+        "publishedKst": "2026-12-23T02:00:00+09:00",
+        "topic": "Vercel AI Gateway 일괄 처리 베타",
+        "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
+      },
+      {
+        "publishedKst": "2026-12-23T04:00:00+09:00",
+        "topic": "ChatGPT for Financial Services의 GPT-6.3 Astra",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      },
+      {
+        "publishedKst": "2026-12-23T04:05:17+09:00",
+        "topic": "Microsoft Copilot의 Claude 5.6 지원",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239"
+      },
+      {
+        "publishedKst": "2026-12-23T04:23:01+09:00",
+        "topic": "Perplexity Orchestrator API의 Amazon Ergo 도구 제한 처리",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog#december-2026"
+      },
+      {
+        "publishedKst": "2026-12-23T04:28:33+09:00",
+        "topic": "Perplexity Orchestrator API의 GPT Image 2 지원 종료 예고",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog#december-2026"
+      },
+      {
+        "publishedKst": "2026-12-23T07:00:00+09:00",
+        "topic": "Vercel Agent Investigations 변경",
+        "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus"
+      },
+      {
+        "publishedKst": "2026-12-23T08:37:32+09:00",
+        "topic": "Perplexity Agent API 중간 추론 기본값 복원. 22일 게시한 Hydra 1 Flash 버전 고정 기능과 중복 확인",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog#december-2026"
+      }
+    ],
+    "failures": [],
+    "completionEligible": true,
+    "requiresSuccessfulReport": true,
+    "completionNote": "지정 서비스 25개를 공식 공개 자료로 개별 조사하고 게시 후 원격 검증을 마침. 다음 실행에서 이 기간과 SHA의 성공 보고를 대조한 뒤에만 lastCompleted로 승격."
+  },
   "skippedAnnouncements": [
     {
       "date": "2026-12-21",
@@ -43,6 +378,96 @@
       "url": "https://claude.com/changelog/better-time-estimates",
       "topic": "Claude 5.6의 예상 작업 시간 개선",
       "reason": "신규 모델의 부수적 개선으로 별도 카드에서 제외"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "OpenAI 캐나다 사무소 개설",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "reason": "기업 소식"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "OpenAI 안전성 평가 방법 소개",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "reason": "안전성 평가 절차에 관한 글로 새 제품 기능 발표가 없음"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "ElevenLabs 다국어 혼용 음성 전사",
+      "url": "https://elevenlabs.io/blog/code-switching-for-mixed-language-speech",
+      "reason": "사용법과 개념 설명"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "ElevenLabs 오픈소스 기금",
+      "url": "https://elevenlabs.io/blog/elevenlabs-engineers-oss-fund-cycle-2",
+      "reason": "지원 사업 소식"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Google DeepMind 에이전트 행동 감시 성능 평가",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "reason": "기존 보호 기능의 연구 결과로 별도 출시가 확인되지 않음"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Google 올해의 활용 팁과 프롬프트 70개",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "reason": "사용법 모음"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Mistral Discovery",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "reason": "과학 연구팀 소개"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Claude Code 2.1.355",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "reason": "버그 수정 및 안정화"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Claude Duet 모델·추론 강도 선택",
+      "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+      "reason": "공식 피드 시각은 한국 기준 22일이지만 21일 공식 게시일로 이미 게시한 같은 발표"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Claude 5.6 구조화 출력 변경",
+      "url": "https://claude.com/changelog/structured-outputs-v2",
+      "reason": "공식 피드 시각은 한국 기준 22일이지만 21일 공식 게시일로 이미 게시한 같은 발표"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Claude 3D Builds 베타",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "reason": "공식 피드 시각은 한국 기준 22일이지만 21일 공식 게시일로 이미 게시한 같은 발표"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Claude Opus·Sonnet 5.6 출시",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "reason": "공식 피드 시각은 한국 기준 22일이지만 21일 공식 게시일로 이미 게시한 같은 발표"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Claude Admin API 수강 내역",
+      "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
+      "reason": "공식 피드 시각은 한국 기준 22일이지만 21일 공식 게시일로 이미 게시한 같은 발표"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Claude 5.6 추론 요약 스트리밍 변경",
+      "url": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
+      "reason": "기존 5.6 출시 발표에 속하는 모델 동작 설명으로 별도 카드 제외"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Claude Sonnet 5.6 추론 기본 동작 변경",
+      "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
+      "reason": "기존 5.6 출시 발표에 속하는 모델 동작 설명으로 별도 카드 제외"
     }
   ]
 }
