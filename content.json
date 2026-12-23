@@ -205,6 +205,168 @@
   ],
   "news": [
     {
+      "service": "Suno",
+      "title": "Suno Studio 2.1, 영상 트랙과 보컬 음정 편집 지원",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-suno-studio-2-1.html"
+    },
+    {
+      "service": "Perplexity",
+      "title": "Perplexity Search API, 검색 정확도와 응답 속도 개선",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-perplexity-search-api-fast.html"
+    },
+    {
+      "service": "Perplexity",
+      "title": "Perplexity Agent·Orchestrator API에 Claude 5.6 추가",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-perplexity-claude-5-6.html"
+    },
+    {
+      "service": "Perplexity",
+      "title": "Perplexity Agent API에 Hydra 1 Flash 기반 중간 추론 옵션 추가",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-perplexity-hydra-flash-medium.html"
+    },
+    {
+      "service": "OpenCode",
+      "title": "OpenCode 2.6.7, Persistent 모드 지원 확대와 대화 내보내기 추가",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-opencode-persistent-export.html"
+    },
+    {
+      "service": "OpenClaw",
+      "title": "OpenClaw 장기 지원 게이트웨이에 Google AI Ultra 로그인과 GPT-6.3 Astra 추가",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-openclaw-gateway-google-ultra-astra.html"
+    },
+    {
+      "service": "Microsoft",
+      "title": "Microsoft Foundry에서 Claude Opus 5.6과 Sonnet 5.6 정식 제공",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-microsoft-foundry-claude-5-6.html"
+    },
+    {
+      "service": "Meta AI",
+      "title": "Meta Muse Network, 개인 AI 에이전트 간 협업 지원",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-meta-muse-network.html"
+    },
+    {
+      "service": "Lovable",
+      "title": "Lovable, 업무용 커넥터 3종과 Gemini Helium 지원",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-lovable-connectors-gemini-helium.html"
+    },
+    {
+      "service": "Lovable",
+      "title": "Lovable 앱에 Claude Fable 5.2 추가",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-lovable-claude-fable-5-2.html"
+    },
+    {
+      "service": "Kiro",
+      "title": "Kiro IDE 1.7.76, 대화 자동 요약 시점 설정 지원",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-kiro-ide-compaction-threshold.html"
+    },
+    {
+      "service": "Kimi",
+      "title": "Kimi K3.2 Flash 공개",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-kimi-k3-2-flash.html"
+    },
+    {
+      "service": "Qwen",
+      "title": "HappyOyster 1.5 Adventure, 가상 세계 체험 시간과 조작 기능 확대",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-qwen-happyoyster-adventure.html"
+    },
+    {
+      "service": "Google",
+      "title": "Google Cloud AlloyDB의 AI 쿼리 최적화 기능 정식 출시",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-google-alloydb-ai-functions.html"
+    },
+    {
+      "service": "Google",
+      "title": "Google Analytics의 Ask Advisor에 Google Trends 연동",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-google-analytics-ask-advisor-trends.html"
+    },
+    {
+      "service": "Copilot",
+      "title": "GitHub Copilot에 Claude Opus 5.6과 Sonnet 5.6 정식 도입",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-github-copilot-claude-5-6.html"
+    },
+    {
+      "service": "FASHN AI",
+      "title": "FASHN Agent에 영상 프레임 보간 기능 추가",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-fashn-video-frame-interpolation.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude Tag API에 인증 정보와 도메인 관리 기능 추가",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-claude-tag-bundle-api.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude Enterprise API, 월 마감 전 비용 조회 범위 확대",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-claude-enterprise-cost-reports.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude Code 2.1.354, 5.6 모델과 커넥터 파일 전송 지원",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-claude-code-models-connector-files.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude API, 중단된 응답을 이어받는 기능 베타 공개",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-claude-resumable-messages.html"
+    },
+    {
+      "service": "Claude",
+      "title": "Claude 프로젝트 간 메시지 전송 베타 공개",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-claude-project-messaging.html"
+    },
+    {
+      "service": "ChatGPT",
+      "title": "ChatGPT의 dot, 회의 중 질의응답과 후속 작업 지원",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-chatgpt-dot-meetings.html"
+    },
+    {
+      "service": "AWS",
+      "title": "Amazon Connect Customer, AI 음성 상담 언어와 목소리 확대",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-amazon-connect-customer-voices.html"
+    },
+    {
+      "service": "AWS",
+      "title": "Amazon Bedrock에서 OpenAI Voyager의 GPT-Ada 제한 공개",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-aws-bedrock-voyager-gpt-ada.html"
+    },
+    {
+      "service": "AWS",
+      "title": "Amazon Bedrock에서 Daybreak Red의 GPT-6.2 Cyber 지원",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-aws-bedrock-daybreak-gpt-6-2-cyber.html"
+    },
+    {
+      "service": "AWS",
+      "title": "Amazon Bedrock과 Claude Platform on AWS에 Claude 5.6 추가",
+      "date": "2026-12-22",
+      "file": "News/2026-12-22-aws-bedrock-claude-5-6.html"
+    },
+    {
       "service": "Vercel",
       "title": "Vercel AI Gateway에 Deepgram 음성 모델 6종 추가",
       "date": "2026-12-21",
@@ -4615,6 +4777,14 @@
     {
       "name": "commercetools",
       "color": "#5546b5"
+    },
+    {
+      "name": "OpenCode",
+      "color": "#3649a6"
+    },
+    {
+      "name": "FASHN AI",
+      "color": "#b7366e"
     }
   ]
 }
