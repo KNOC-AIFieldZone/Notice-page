@@ -6,7 +6,285 @@
     "verifiedCommit": "8ec436914e33717cbc256411560ec76c10dacb29",
     "publishedCount": 27
   },
-  "pendingReport": null,
+  "pendingReport": {
+    "fromDate": "2026-12-23",
+    "throughDate": "2026-12-23",
+    "startKst": "2026-12-23T00:00:00+09:00",
+    "endKst": "2026-12-23T23:59:59+09:00",
+    "verifiedCommit": "22fef82940f2a17a79dd906b763b758199ee2361",
+    "publishedCount": 13,
+    "cards": [
+      {
+        "file": "News/2026-12-23-chatgpt-financial-services-astra.html",
+        "title": "금융기관용 ChatGPT에 GPT-6.3 Astra 기반 기업 검색 기능 추가",
+        "source": "https://openai.com/index/chatgpt-financial-services-updates",
+        "publishedKst": "2026-12-23T04:00:00+09:00",
+        "timeSource": "https://openai.com/news/rss.xml"
+      },
+      {
+        "file": "News/2026-12-23-microsoft-copilot-claude-5-6.html",
+        "title": "Microsoft Copilot에 Claude Opus 5.6과 Sonnet 5.6 도입",
+        "source": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+        "publishedKst": "2026-12-23T04:05:17+09:00",
+        "timeSource": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
+        "timeNote": "직전 조사에서 기록한 공식 피드 게시 시각을 적용함. 이번 조회에서 같은 글의 피드 시각은 06:37:08 KST로 두 시각 모두 조사 기간에 해당함."
+      },
+      {
+        "file": "News/2026-12-23-vercel-ai-gateway-batch-beta.html",
+        "title": "Vercel AI Gateway, 여러 모델의 텍스트 일괄 처리 베타 공개",
+        "source": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+        "publishedKst": "2026-12-23T02:00:00+09:00",
+        "timeSource": "https://vercel.com/atom"
+      },
+      {
+        "file": "News/2026-12-23-aws-agentcore-evaluator-migration.html",
+        "title": "Amazon Bedrock AgentCore로 맞춤 평가 도구를 옮기는 스킬 공개",
+        "source": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "publishedKst": "2026-12-23T01:48:34+09:00",
+        "timeSource": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      {
+        "file": "News/2026-12-23-onstar-gemini-lyriq.html",
+        "title": "캐딜락 리릭에 Gemini 기반 OnStar AI 비서 도입",
+        "source": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+        "publishedKst": "2026-12-23T01:00:00+09:00",
+        "timeSource": "https://blog.google/rss/",
+        "additionalSources": [
+          {
+            "source": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1222-onstar-ai.html"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-23-gemini-helium-for-cyber.html",
+        "title": "Google, 보안 업무용 Gemini Helium 정식 출시",
+        "source": "https://docs.cloud.google.com/gemini/platform/release-notes",
+        "publishedKst": "2026-12-23T17:00:00+09:00",
+        "timeSource": "https://docs.cloud.google.com/feeds/gemini-enterprise-agent-platform-release-notes.xml"
+      },
+      {
+        "file": "News/2026-12-23-openai-sdk-image-references.html",
+        "title": "OpenAI SDK, 저장한 요청 ID와 이미지 참조로 편집 지원",
+        "source": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+        "publishedKst": "2026-12-23T04:29:29+09:00",
+        "additionalSources": [
+          {
+            "source": "https://github.com/openai/openai-node/releases/tag/v7.81.0",
+            "publishedKst": "2026-12-23T04:29:44+09:00"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-23-claude-sdk-auto-resume.html",
+        "title": "Claude SDK, 중단된 응답 자동 재개 지원",
+        "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+        "publishedKst": "2026-12-23T03:33:11+09:00",
+        "additionalSources": [
+          {
+            "source": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+            "publishedKst": "2026-12-23T03:33:12+09:00"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-23-codex-cli-0-180.html",
+        "title": "Codex CLI 0.180.0, 추론 강도 조절과 장시간 작업 추적 지원",
+        "source": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+        "publishedKst": "2026-12-23T10:47:07+09:00"
+      },
+      {
+        "file": "News/2026-12-23-copilot-cli-resume-all.html",
+        "title": "GitHub Copilot CLI, 폴더별 작업 세션 일괄 복원 지원",
+        "source": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-4",
+        "publishedKst": "2026-12-23T05:30:38+09:00"
+      },
+      {
+        "file": "News/2026-12-23-openclaw-automation-suggestions.html",
+        "title": "OpenClaw 2026.12.18, 반복 작업 개선 제안과 메모리 이전 지원",
+        "source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18",
+        "publishedKst": "2026-12-23T02:47:28+09:00",
+        "additionalSources": [
+          {
+            "source": "https://docs.openclaw.ai/releases/2026.12.18"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-23-openclaw-beta-remote-video.html",
+        "title": "OpenClaw 베타, 원격 기기에서 대화 실행과 실시간 카메라 공유 지원",
+        "source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.1",
+        "publishedKst": "2026-12-23T01:56:09+09:00"
+      },
+      {
+        "file": "News/2026-12-23-openclaw-beta-kimi-omp.html",
+        "title": "OpenClaw 베타, Kimi Code 추론 강도 선택과 omp pass 연결 지원",
+        "source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.2",
+        "publishedKst": "2026-12-23T23:11:07+09:00"
+      }
+    ],
+    "checkedServices": [
+      "OpenAI / ChatGPT",
+      "Google / Gemini",
+      "Claude / Anthropic",
+      "Perplexity",
+      "xAI / Grok",
+      "ElevenLabs",
+      "Flowith",
+      "Genspark",
+      "Notion AI",
+      "Poe",
+      "Character AI",
+      "Cursor",
+      "Suno",
+      "Runway",
+      "HeyGen",
+      "Lilys AI / Readray",
+      "Skywork",
+      "Manus",
+      "Canva AI",
+      "Gemini Notebook / NotebookLM",
+      "DeepSeek",
+      "Midjourney",
+      "Replit",
+      "Gamma",
+      "InlineAI"
+    ],
+    "additionalServices": [
+      "AWS",
+      "Anthropic SDK",
+      "OpenAI SDK",
+      "GitHub Copilot",
+      "Microsoft Copilot",
+      "OpenClaw",
+      "OnStar",
+      "Vercel",
+      "Lovable",
+      "OpenCode",
+      "Kiro",
+      "Kimi",
+      "Qwen",
+      "MiniMax",
+      "Meta AI",
+      "Cohere",
+      "Luma",
+      "Kling AI",
+      "Mistral AI",
+      "Figma",
+      "Harvey",
+      "Kilo Code"
+    ],
+    "verification": {
+      "newsBefore": 704,
+      "newsAfter": 717,
+      "originalNoticesPreserved": 16,
+      "otherFieldsPreserved": true,
+      "existingNewsPreserved": true,
+      "htmlVerified": 13,
+      "officialLinks": 17,
+      "newServiceTags": [
+        "OnStar"
+      ],
+      "orderVerified": true,
+      "changedFileCount": 14,
+      "allChangedBlobsCompared": true,
+      "remoteMainVerified": true
+    },
+    "exclusions": [
+      "OpenAI 애니메이션 시연, Google 인터뷰, Suno 사례와 Claude Code 안정화 제외",
+      "Perplexity의 추론 기본값 복원과 내부 성능 개선 회고 제외",
+      "한국시간 24일 발표는 다음 조사로 이월"
+    ],
+    "coverageLimits": [
+      "InlineAI 비공개 변경 기록은 열람할 수 없어 공식 블로그와 공개 영상으로 조사함. Poe는 공식 Creator 변경 기록·공개 계정을 함께 확인함.",
+      "일부 영상·운영 계정의 전체 게시 이력은 공개되지 않음. 최신 목록이 늦게 반영되는 경우 공식 피드와 개별 공지를 추가 확인함.",
+      "Cloud 터미널을 사용할 수 없어 연결된 GitHub 도구로 원격 파일을 읽고 일반 fast-forward 방식으로 게시·검증함."
+    ],
+    "unverified": [
+      {
+        "topic": "AWS Quick의 Harvey 연동",
+        "reason": "11월 29일 공식 법률 분야 목록에도 Harvey가 있어 새 지원 범위를 확인하지 못함",
+        "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+        "relatedSource": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/"
+      },
+      {
+        "topic": "Runway CLI",
+        "reason": "첫 공식 릴리스는 22일 KST이고 23일 별도 공식 출시 시각은 확인되지 않음",
+        "url": "https://dev.runway.com/cli",
+        "relatedSource": "https://github.com/runwayml/cli/releases/tag/v0.1.0"
+      },
+      {
+        "topic": "Codex CLI 0.180.0 및 0.181.0 알파 빌드",
+        "reason": "구체적 기능이 없는 버전 공지. 정식 0.180.0 변경 사항만 게시",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9"
+      },
+      {
+        "topic": "Copilot CLI 1.0.130-6",
+        "reason": "수정 및 변경이라는 문구 외에 확인할 내용 없음",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-6"
+      }
+    ],
+    "nextReviewKst": [
+      {
+        "publishedKst": "2026-12-24T00:39:00+09:00",
+        "topic": "Vercel MCP 응답 크기 확인",
+        "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes"
+      },
+      {
+        "publishedKst": "2026-12-24T01:00:00+09:00",
+        "topic": "Amazon Bedrock의 유럽 리전 간 Claude Fable 5.2·Mythos 5.2 추론",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/"
+      },
+      {
+        "publishedKst": "2026-12-24T01:06:59+09:00",
+        "topic": "Perplexity Seedance 2.6 지원",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog"
+      },
+      {
+        "publishedKst": "2026-12-24T01:06:59+09:00",
+        "topic": "Perplexity Gemini Flex 요금 옵션",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog"
+      },
+      {
+        "publishedKst": "2026-12-24T01:21:50+09:00",
+        "topic": "AWS Quick의 BI 대시보드 이전",
+        "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/"
+      },
+      {
+        "publishedKst": "2026-12-24T02:19:44+09:00",
+        "topic": "Perplexity 메시지 API의 추론 업데이트",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog"
+      },
+      {
+        "publishedKst": "2026-12-24T04:22:40+09:00",
+        "topic": "Perplexity DeepSeek V4.1 Flash 1214 문맥 확대",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog"
+      },
+      {
+        "publishedKst": "2026-12-24T06:11:57+09:00",
+        "topic": "Perplexity DeepSeek V4.1 Flash·GLM 5.3 Flash 한도 확대",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog"
+      },
+      {
+        "publishedKst": "2026-12-24T06:27:50+09:00",
+        "topic": "Gamma 12월 업데이트의 브랜드 가져오기·스킬·댓글 반영 등",
+        "url": "https://meetgamma.canny.io/announcements/whats-new-in-gamma-december-2026"
+      },
+      {
+        "publishedKst": "2026-12-24T07:44:12+09:00",
+        "topic": "Perplexity 이미지·영상 검색 API",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog"
+      },
+      {
+        "publishedKst": "2026-12-24T08:02:11+09:00",
+        "topic": "Lovable 프로젝트 간 메모리·커넥터·Claude 5.6",
+        "url": "https://docs.lovable.dev/changelog"
+      }
+    ],
+    "failures": [],
+    "completionEligible": true,
+    "requiresSuccessfulReport": true,
+    "completionNote": "지정 서비스 25개를 개별 조사하고 원격 게시 및 검증을 완료함. 다음 실행에서 같은 기간과 SHA에 대한 성공 보고를 확인하기 전까지 lastCompleted는 2026-12-22로 유지함."
+  },
   "skippedAnnouncements": [
     {
       "date": "2026-12-21",
@@ -133,6 +411,126 @@
       "topic": "Claude Sonnet 5.6 추론 기본 동작 변경",
       "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
       "reason": "기존 5.6 출시 발표에 속하는 모델 동작 설명으로 별도 카드 제외"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://openai.com/index/animating-worlds",
+      "topic": "OpenAI Animating worlds",
+      "reason": "기존 Voyager 모델을 사용한 애니메이션 시연"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+      "topic": "Google 일본 창작자 협력",
+      "reason": "협력 사례 및 활동 정리"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "topic": "Google Gemini 모델 학습 과정",
+      "reason": "기존 모델 개발 과정 인터뷰"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
+      "topic": "Suno와 Gabry Ponte 협업",
+      "reason": "아티스트 인터뷰와 활용 사례"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/",
+      "topic": "Character.AI 운영 관련 질의응답",
+      "reason": "정책 및 커뮤니티 안내"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "topic": "Perplexity 웹 세션 로딩 시간 단축",
+      "reason": "9월 이후의 내부 최적화 과정과 누적 측정 결과를 회고한 글"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://docs.perplexity.ai/docs/resources/changelog",
+      "topic": "Perplexity Agent API의 중간 추론 설정 복원",
+      "reason": "종전 기본값 복원으로 버전 지정은 22일에 게시함"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://docs.perplexity.ai/docs/resources/changelog",
+      "topic": "Perplexity GPT Image 2 종료 안내",
+      "reason": "기존 모델의 지원 종료 일정 안내"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://docs.perplexity.ai/docs/resources/changelog",
+      "topic": "Perplexity Amazon Ergo의 엄격 모드 한도 초과 처리",
+      "reason": "기존 모델의 도구 한도와 예외 처리에 관한 안내"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "topic": "Vercel Agent Investigations 제공량 변경",
+      "reason": "신규 팀의 요금제 기본 제공량 변경"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+      "topic": "Vercel Daemons 사용자 환경 지원",
+      "reason": "일반 배포 기능으로 AI 서비스 변화에 해당하지 않음"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "topic": "AgentCore 정책 작성 스킬 사용법",
+      "reason": "11월에 제공된 스킬의 기술 가이드"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "topic": "Zuora 에이전트 평가 사례",
+      "reason": "고객 구축 사례"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "topic": "Nice One 아랍어 검색 사례",
+      "reason": "고객 구축 사례"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "topic": "자기 교정 Text-to-SQL 에이전트 구성",
+      "reason": "기술 가이드"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "topic": "SAP의 Amazon Nova 학습 사례",
+      "reason": "고객 구축 사례"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "topic": "Claude Code v2.1.357",
+      "reason": "버그 수정과 안정화"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "topic": "Claude Code v2.1.356",
+      "reason": "버그 수정과 안정화"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-5",
+      "topic": "Copilot CLI 1.0.130-5",
+      "reason": "명령 처리 및 프록시 관련 버그 수정"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.2",
+      "topic": "Kilo Code 7.11.2",
+      "reason": "기존 버전 전환과 계정·정책 표시 및 안정화"
     }
   ]
 }
