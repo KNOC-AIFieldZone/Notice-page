@@ -6,7 +6,450 @@
     "verifiedCommit": "22fef82940f2a17a79dd906b763b758199ee2361",
     "publishedCount": 13
   },
-  "pendingReport": null,
+  "pendingReport": {
+    "fromDate": "2026-12-24",
+    "throughDate": "2026-12-24",
+    "startKst": "2026-12-24T00:00:00+09:00",
+    "endKst": "2026-12-24T23:59:59+09:00",
+    "verifiedCommit": "060b533b8109502506c0d28385f578956b12f812",
+    "publishedCount": 38,
+    "publicationCommits": [
+      "61c3d1733f3fd479b52ef6bc12b83b948021ee12",
+      "060b533b8109502506c0d28385f578956b12f812"
+    ],
+    "cards": [
+      {
+        "file": "News/2026-12-24-chatgpt-codex-stereo-sound.html",
+        "title": "ChatGPT와 Codex, 효과음과 배경음·음성을 스테레오로 생성",
+        "source": "https://www.linkedin.com/posts/openai-devs_weve-improved-sound-generation-in-chatgpt-activity-7541660065519562752-OfcZ",
+        "publishedKst": "2026-12-24T09:24:36.887+09:00",
+        "additionalSources": [
+          {
+            "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-24-perplexity-image-video-search.html",
+        "title": "Perplexity Search API, 이미지와 동영상 검색 지원",
+        "source": "https://docs.perplexity.ai/docs/resources/changelog#december-2026:~:text=Image%20and%20video%20search%20endpoints",
+        "publishedKst": "2026-12-24T07:44:12+09:00",
+        "timeSource": "https://docs.perplexity.ai/docs/resources/changelog/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-perplexity-flash-token-limits.html",
+        "title": "Perplexity, DeepSeek V4.1 Flash와 GLM 5.3 Flash 처리 한도 확대",
+        "source": "https://docs.perplexity.ai/docs/resources/changelog#december-2026-2:~:text=Higher%20token%20limits%20for%20DeepSeek%20V4.1%20Flash%20and%20GLM%205.3%20Flash",
+        "publishedKst": "2026-12-24T06:11:57+09:00",
+        "timeSource": "https://docs.perplexity.ai/docs/resources/changelog/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-perplexity-deepseek-flash-1214-context.html",
+        "title": "Perplexity, DeepSeek V4.1 Flash 1214의 문맥 길이 4배 확대",
+        "source": "https://docs.perplexity.ai/docs/resources/changelog#december-2026-3:~:text=DeepSeek%20V4.1%20Flash%201214%20has%20a%201%2C048%2C576-token%20context%20window",
+        "publishedKst": "2026-12-24T04:22:40+09:00",
+        "timeSource": "https://docs.perplexity.ai/docs/resources/changelog/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-perplexity-messages-progress.html",
+        "title": "Perplexity, 도구 호출 전 진행 상황을 받는 메시지 옵션 추가",
+        "source": "https://docs.perplexity.ai/docs/resources/changelog#december-2026-4:~:text=thinking.display%20accepts%20updates",
+        "publishedKst": "2026-12-24T02:19:44+09:00",
+        "timeSource": "https://docs.perplexity.ai/docs/resources/changelog/rss.xml",
+        "additionalSources": [
+          {
+            "source": "https://docs.perplexity.ai/api-reference/gateway-messages-post"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-24-perplexity-seedance-26.html",
+        "title": "Perplexity Orchestrator API, Seedance 2.6 영상 생성 지원",
+        "source": "https://docs.perplexity.ai/docs/resources/changelog#december-2026-5:~:text=Seedance%202.6%20on%20the%20Orchestrator%20API",
+        "publishedKst": "2026-12-24T01:06:59+09:00",
+        "timeSource": "https://docs.perplexity.ai/docs/resources/changelog/rss.xml",
+        "additionalSources": [
+          {
+            "source": "https://docs.perplexity.ai/docs/orchestrator/video-generation"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-24-perplexity-gemini-flex.html",
+        "title": "Perplexity, Gemini 호출 요금을 절반으로 낮추는 Flex 옵션 도입",
+        "source": "https://docs.perplexity.ai/docs/resources/changelog#december-2026-6:~:text=flex%20service%20tier%20on%20Google%20Gemini%20models",
+        "publishedKst": "2026-12-24T01:06:59+09:00",
+        "timeSource": "https://docs.perplexity.ai/docs/resources/changelog/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-gamma-brand-import-skills.html",
+        "title": "Gamma, 웹사이트에서 브랜드 정보 가져오기와 반복 작업 저장 지원",
+        "source": "https://meetgamma.canny.io/announcements/whats-new-in-gamma-december-2026",
+        "publishedKst": "2026-12-24T06:27:50+09:00",
+        "timeSource": "https://meetgamma.canny.io/api/changelog/feed.rss"
+      },
+      {
+        "file": "News/2026-12-24-lovable-project-memory-claude.html",
+        "title": "Lovable, 프로젝트 간 메모리 공유와 Claude 5.6 지원",
+        "source": "https://docs.lovable.dev/changelog#dec-23-2026",
+        "publishedKst": "2026-12-24T08:02:11+09:00",
+        "timeSource": "https://docs.lovable.dev/changelog/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-bedrock-eu-claude-52.html",
+        "title": "Amazon Bedrock, EU 안에서 Claude Fable 5.2·Mythos 5.2 추론 지원",
+        "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+        "publishedKst": "2026-12-24T01:00:00+09:00",
+        "timeSource": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+      },
+      {
+        "file": "News/2026-12-24-vercel-mcp-response-size.html",
+        "title": "Vercel, MCP 도구별 응답 크기 분석 지원",
+        "source": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+        "publishedKst": "2026-12-24T00:39:00+09:00",
+        "timeSource": "https://vercel.com/atom"
+      },
+      {
+        "file": "News/2026-12-24-fashn-gallery-image-editor.html",
+        "title": "FASHN AI, 사진 속 인물과 옷을 재배치하는 편집기 공개",
+        "source": "https://fashn.ai/changelog/app-image-editor",
+        "publishedKst": "2026-12-24T01:00:00+09:00"
+      },
+      {
+        "file": "News/2026-12-24-createvision-valentine-card.html",
+        "title": "CreateVision AI, 사진과 수정 가능한 문구로 밸런타인 카드 제작 지원",
+        "source": "https://createvision.ai/changelog#valentine-card-maker-rebuilt",
+        "officialDate": "2026-12-24"
+      },
+      {
+        "file": "News/2026-12-24-createvision-group-photos.html",
+        "title": "CreateVision AI, 따로 찍은 사진으로 최대 8명까지 단체 사진 합성",
+        "source": "https://createvision.ai/changelog#family-group-photo-jobs",
+        "officialDate": "2026-12-24"
+      },
+      {
+        "file": "News/2026-12-24-createvision-old-photos.html",
+        "title": "CreateVision AI, 옛 사진 복원 시 얼굴 보존과 색상 지정 지원",
+        "source": "https://createvision.ai/changelog#old-photo-restoration-choices",
+        "officialDate": "2026-12-24"
+      },
+      {
+        "file": "News/2026-12-24-astria-browser-models.html",
+        "title": "Astria, 브라우저에서 무료로 실행하는 이미지·음악·음성 모델 공개",
+        "source": "https://www.astria.ai/updates/195",
+        "publishedKst": "2026-12-24T07:07:20+09:00"
+      },
+      {
+        "file": "News/2026-12-24-fal-kling-45-reference-video.html",
+        "title": "fal.ai, Kling 4.5 프리뷰에 여러 참조 이미지로 영상 만들기 추가",
+        "source": "https://fal.ai/models/kling/v4.5-preview/reference-to-video",
+        "publishedKst": "2026-12-24T03:51:27+09:00",
+        "timeSource": "https://fal.ai/changelog/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-fal-rodin-25-max.html",
+        "title": "fal.ai, Rodin 2.5에 더 세밀한 3D 모델을 만드는 Max 등급 추가",
+        "source": "https://fal.ai/models/fal-ai/hyper3d/rodin/v2.5/api",
+        "publishedKst": "2026-12-24T12:28:08+09:00",
+        "timeSource": "https://fal.ai/changelog/rss.xml",
+        "additionalSources": [
+          {
+            "source": "https://fal.ai/models/fal-ai/hyper3d/rodin/v2.5/text-to-3d/api"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-24-tencent-hy41-flash.html",
+        "title": "텐센트 클라우드와 GlobalGPT, Hy4 Flash를 Hy4.1 Flash로 전환",
+        "source": "https://cloud.tencent.com/announce/detail/2636",
+        "officialDate": "2026-12-24",
+        "additionalSources": [
+          {
+            "source": "https://www.glbgpt.com/updates/hy4-1-flash",
+            "publishedKst": "2026-12-24T09:00:00+09:00",
+            "timeSource": "https://www.glbgpt.com/updates/rss.xml"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-24-base44-claude-56.html",
+        "title": "Base44, 앱에서 Claude Opus 5.6과 Sonnet 5.6 선택 지원",
+        "source": "https://docs.base44.com/changelog/developers#new-claude-opus-5-6-and-claude-sonnet-5-6-models",
+        "publishedKst": "2026-12-24T23:33:11+09:00",
+        "timeSource": "https://docs.base44.com/changelog/developers/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-base44-whatsapp-agents.html",
+        "title": "Base44, 앱 에이전트와 WhatsApp 비즈니스 번호를 연결하는 API 베타 공개",
+        "source": "https://docs.base44.com/changelog/developers#new-whatsapp-setup-endpoints-in-the-apps-api-beta",
+        "publishedKst": "2026-12-24T19:22:09+09:00",
+        "timeSource": "https://docs.base44.com/changelog/developers/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-base44-gateway-image-tools.html",
+        "title": "Base44, AI Gateway에 이미지 확대·배경 제거·레이어 분리 도구 추가",
+        "source": "https://docs.base44.com/changelog/developers#new-image-tools-in-the-ai-gateway",
+        "publishedKst": "2026-12-24T19:22:09+09:00",
+        "timeSource": "https://docs.base44.com/changelog/developers/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-base44-happywan-prime.html",
+        "title": "Base44, HappyWan Prime으로 4K HDR 영상 생성 지원",
+        "source": "https://docs.base44.com/changelog/developers#updated-happywan-prime-in-the-ai-gateway",
+        "publishedKst": "2026-12-24T19:22:09+09:00",
+        "timeSource": "https://docs.base44.com/changelog/developers/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-base44-gateway-speech.html",
+        "title": "Base44, AI Gateway에 음성 합성 API와 모델 7종 추가",
+        "source": "https://docs.base44.com/changelog/developers#new-speech-generation-in-the-ai-gateway",
+        "publishedKst": "2026-12-24T18:42:11+09:00",
+        "timeSource": "https://docs.base44.com/changelog/developers/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-base44-gateway-music-video.html",
+        "title": "Base44, 음악 모델 3종과 영상 모델 4종을 AI Gateway에 추가",
+        "source": "https://docs.base44.com/changelog/developers#updated-new-music-and-video-models-in-the-ai-gateway",
+        "publishedKst": "2026-12-24T18:48:56+09:00",
+        "timeSource": "https://docs.base44.com/changelog/developers/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-base44-ios-purchases.html",
+        "title": "Base44, AI 채팅으로 iOS 앱 내 구매 기능 구현 지원",
+        "source": "https://docs.base44.com/changelog/product#in-app-purchases-in-your-ios-app",
+        "publishedKst": "2026-12-24T18:52:53+09:00",
+        "timeSource": "https://docs.base44.com/changelog/product/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-base44-background-trip-recording.html",
+        "title": "Base44, 휴대폰이 잠겨도 경로를 기록하는 앱 제작 지원",
+        "source": "https://docs.base44.com/changelog/product#record-trips-while-the-phone-is-locked",
+        "publishedKst": "2026-12-24T18:56:05+09:00",
+        "timeSource": "https://docs.base44.com/changelog/product/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-base44-superagent-pause.html",
+        "title": "Base44, 기록을 유지한 채 Superagent 일시 정지 지원",
+        "source": "https://docs.base44.com/changelog/product#pause-and-resume-your-superagent",
+        "publishedKst": "2026-12-24T18:46:52+09:00",
+        "timeSource": "https://docs.base44.com/changelog/product/rss.xml"
+      },
+      {
+        "file": "News/2026-12-24-base44-base-code-large-repos.html",
+        "title": "Base44, Base Code에서 대용량 파일 이력이 긴 GitHub 저장소 지원",
+        "source": "https://docs.base44.com/changelog/product#larger-repositories-in-base-code",
+        "publishedKst": "2026-12-24T18:55:15+09:00",
+        "timeSource": "https://docs.base44.com/changelog/product/rss.xml",
+        "additionalSources": [
+          {
+            "source": "https://docs.base44.com/base-code/getting-started"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-24-openai-agents-guardrail-format.html",
+        "title": "OpenAI Agents SDK, 사용자 입력 검사 형식 통일 지원",
+        "source": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+        "publishedKst": "2026-12-24T17:30:07+09:00",
+        "additionalSources": [
+          {
+            "source": "https://github.com/openai/openai-agents-python/pull/6951"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-24-vercel-elevenlabs-scribe-options.html",
+        "title": "Vercel AI SDK, ElevenLabs 음성 인식에 숫자 표기와 보조 언어 설정 추가",
+        "source": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/elevenlabs%402.0.79",
+        "publishedKst": "2026-12-24T07:17:07+09:00"
+      },
+      {
+        "file": "News/2026-12-24-ollama-native-agent.html",
+        "title": "Ollama, 터미널에서 에이전트 실행과 대화 저장 지원",
+        "source": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+        "publishedKst": "2026-12-24T13:43:37+09:00"
+      },
+      {
+        "file": "News/2026-12-24-qwen-code-session-transfer.html",
+        "title": "Qwen Code, 대화 내보내기와 세션 복원·한국어 번역 지원",
+        "source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+        "publishedKst": "2026-12-24T17:30:07+09:00"
+      },
+      {
+        "file": "News/2026-12-24-opencode-native-arm64-musl.html",
+        "title": "OpenCode 네이티브 터미널 프리뷰, Windows ARM64와 Alpine Linux 지원",
+        "source": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9",
+        "publishedKst": "2026-12-24T02:54:15+09:00"
+      },
+      {
+        "file": "News/2026-12-24-kilo-saved-workspace-environments.html",
+        "title": "Kilo Code, 새 클라우드 작업 공간에 저장해 둔 환경 적용 지원",
+        "source": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.3",
+        "publishedKst": "2026-12-24T04:23:37+09:00",
+        "additionalSources": [
+          {
+            "source": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains/v7.2.1-rc.27",
+            "publishedKst": "2026-12-24T11:29:05+09:00"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-24-openclaw-codex-microphone.html",
+        "title": "OpenClaw 베타, Codex 세션에 녹음만 보내기와 보조 질문 지원",
+        "source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3",
+        "publishedKst": "2026-12-24T18:58:30+09:00"
+      },
+      {
+        "file": "News/2026-12-24-openclaw-kimi-flash-gpt-cyber.html",
+        "title": "OpenClaw, Kimi K3.2 Flash와 GPT-6.2 Cyber 지원",
+        "source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.19",
+        "publishedKst": "2026-12-24T08:44:06+09:00",
+        "additionalSources": [
+          {
+            "source": "https://docs.openclaw.ai/releases/2026.12.19"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-24-vercel-drives-file-access.html",
+        "title": "Vercel Drives, 샌드박스 실행 없이 에이전트 작업 파일 관리 지원",
+        "source": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+        "publishedKst": "2026-12-24T05:52:00+09:00",
+        "timeSource": "https://vercel.com/atom"
+      }
+    ],
+    "checkedServices": [
+      "OpenAI / ChatGPT",
+      "Google / Gemini",
+      "Claude / Anthropic",
+      "Perplexity",
+      "xAI / Grok",
+      "ElevenLabs",
+      "Flowith",
+      "Genspark",
+      "Notion AI",
+      "Poe",
+      "Character AI",
+      "Cursor",
+      "Suno",
+      "Runway",
+      "HeyGen",
+      "Lilys AI / Readray",
+      "Skywork",
+      "Manus",
+      "Canva AI",
+      "Gemini Notebook / NotebookLM",
+      "DeepSeek",
+      "Midjourney",
+      "Replit",
+      "Gamma",
+      "InlineAI"
+    ],
+    "additionalServices": [
+      "AWS",
+      "GitHub Copilot",
+      "Microsoft Copilot",
+      "Kiro",
+      "Vercel",
+      "Lovable",
+      "OpenClaw",
+      "OpenCode",
+      "Ollama",
+      "Kilo Code",
+      "Kimi",
+      "Qwen",
+      "Tencent",
+      "GlobalGPT",
+      "CreateVision AI",
+      "FASHN AI",
+      "Astria",
+      "fal.ai",
+      "Base44",
+      "MiniMax",
+      "Kling AI",
+      "Cohere",
+      "Hugging Face",
+      "Gradium",
+      "Murf",
+      "LangBot",
+      "n8n",
+      "Google Antigravity"
+    ],
+    "verification": {
+      "newsBefore": 717,
+      "newsAfter": 755,
+      "originalNoticesPreserved": 16,
+      "otherFieldsPreserved": true,
+      "existingNewsPreserved": true,
+      "htmlVerified": 38,
+      "officialLinks": 47,
+      "newServiceTags": [
+        "Astria",
+        "Base44",
+        "fal.ai",
+        "Ollama",
+        "Kilo Code"
+      ],
+      "orderVerified": true,
+      "changedFileCount": 39,
+      "allChangedBlobsCompared": true,
+      "remoteMainVerified": true
+    },
+    "exclusions": [
+      "ElevenLabs 받아쓰기 사용법과 AWS Quick 대시보드 이전 가이드, HPE 도입 사례 제외",
+      "Claude Code와 OpenClaw 안정화, Antigravity 언어 설정 복원, Base44 병합 화면 개편 제외",
+      "Gradium Studio 검색과 Murf 채널별 받아쓰기는 공식 게시일이 12월 23일이어서 제외. 수정일은 발표일로 사용하지 않음"
+    ],
+    "coverageLimits": [
+      "InlineAI의 비공개 변경 기록은 열람 불가. 공식 공개 블로그와 공개 영상으로 보완함.",
+      "Poe 블로그 접속 시 로그인 화면이 표시되어 공식 Creator 변경 기록과 공개 계정을 확인함.",
+      "일부 공식 소셜 계정과 영상의 전체 이력은 공개되지 않아 공개 자료로 확인한 범위만 반영함."
+    ],
+    "unverified": [
+      {
+        "topic": "Runway Serials",
+        "url": "https://www.instagram.com/p/DhVGjB7sbeH?hl=en",
+        "relatedSource": "https://www.instagram.com/p/DhSmybSoUZI?hl=en",
+        "reason": "23일과 24일에 같은 주제를 소개해 24일에 새로 제공된 기능을 확인할 수 없음"
+      },
+      {
+        "topic": "Codex CLI 0.181.0-alpha.10~16",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16",
+        "reason": "버전 외에 구체적인 변경 사항이 없음"
+      }
+    ],
+    "nextReviewKst": [
+      {
+        "publishedKst": "2026-12-25T00:30:14+09:00",
+        "topic": "Base44 감사 로그의 이메일 기준 변경",
+        "url": "https://docs.base44.com/changelog/developers#december-24-2026"
+      },
+      {
+        "publishedKst": "2026-12-25T02:00:00+09:00",
+        "topic": "Kiro의 Claude Sonnet 5.6 지원",
+        "url": "https://kiro.dev/changelog/models/sonnet-5-6"
+      },
+      {
+        "publishedKst": "2026-12-25T02:51:09+09:00",
+        "topic": "fal.ai MiniMax H3 Max 반복 영상",
+        "url": "https://fal.ai/models/minimax/h3-max/text-to-video/loop"
+      },
+      {
+        "publishedKst": "2026-12-25T04:00:00+09:00",
+        "topic": "Vercel Token Pass의 GLM 5.4 지원",
+        "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
+      },
+      {
+        "publishedKst": "2026-12-25T04:35:18+09:00",
+        "topic": "GitHub Copilot for JetBrains 예약 자동화",
+        "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+      }
+    ],
+    "failures": [],
+    "completionEligible": true,
+    "requiresSuccessfulReport": true,
+    "completionNote": "지정된 25개 서비스를 개별 확인하고 38건의 원격 게시와 검증을 마침. 다음 실행에서 12월 24일과 검증 커밋이 일치하는 성공 보고를 확인한 후에만 lastCompleted를 갱신함."
+  },
   "skippedAnnouncements": [
     {
       "date": "2026-12-21",
@@ -253,6 +696,96 @@
       "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.2",
       "topic": "Kilo Code 7.11.2",
       "reason": "기존 버전 전환과 계정·정책 표시 및 안정화"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://elevenlabs.io/blog/transcribe-long-audio-video-files",
+      "topic": "ElevenLabs 장시간 음성·영상 받아쓰기",
+      "reason": "기존 기능을 이용하는 방법 안내"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "topic": "Amazon Bedrock AgentCore 외부 가드레일 적용",
+      "reason": "re:Invent에서 이미 정식 출시한 기능의 설정 방법"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "topic": "AWS Quick으로 멀티클라우드 비용 관리",
+      "reason": "HPE 고객 사례"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "topic": "시애틀 AWS Quick 사용자 모임",
+      "reason": "행사 후기"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "topic": "AWS Quick으로 Tableau·Power BI 대시보드 이전",
+      "reason": "12월 14일 발표한 기능의 사용법 안내"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "topic": "GitHub 비밀정보 검사 대상 추가",
+      "reason": "일반 보안 검사 규칙 변경"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "topic": "Vercel의 Nitro v3 지원",
+      "reason": "범용 웹 서버 프레임워크 소개"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "topic": "Vercel Labs의 vgpu 개발 과정",
+      "reason": "그래픽 라이브러리 구현과 에이전트 활용 사례"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "topic": "Vercel Drains 상태 확인",
+      "reason": "일반 로그 전송 상태 모니터링"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "topic": "Claude Code 2.1.358",
+      "reason": "Windows 자동 모드의 명령 판정 보완"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "topic": "OpenClaw 2026.12.20",
+      "reason": "중단된 대화 복구·첨부 파일 전송 등 안정화"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://antigravity.google/docs/changelog/",
+      "topic": "Google Antigravity 앱 2.43.1",
+      "reason": "기존 언어 설정 노출 복원"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://docs.base44.com/changelog/product#old-app-urls-redirect-to-your-new-one",
+      "topic": "Base44 기존 URL 자동 연결",
+      "reason": "AI 기능과 무관한 주소 변경 후 연결 유지"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://docs.base44.com/changelog/product#merge-a-branch-from-one-panel",
+      "topic": "Base44 브랜치 병합 화면",
+      "reason": "기존 브랜치 병합 화면 개편"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://docs.base44.com/changelog/product#one-click-fixes-for-more-vulnerable-packages",
+      "topic": "Base44 의존성 자동 업데이트 범위 확대",
+      "reason": "기존 보안 패치 적용 대상 확대"
     }
   ]
 }
