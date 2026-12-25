@@ -212,6 +212,12 @@
     },
     {
       "service": "Vercel",
+      "title": "Vercel Drives, 샌드박스 실행 없이 에이전트 작업 파일 관리 지원",
+      "date": "2026-12-24",
+      "file": "News/2026-12-24-vercel-drives-file-access.html"
+    },
+    {
+      "service": "Vercel",
       "title": "Vercel AI SDK, ElevenLabs 음성 인식에 숫자 표기와 보조 언어 설정 추가",
       "date": "2026-12-24",
       "file": "News/2026-12-24-vercel-elevenlabs-scribe-options.html"
