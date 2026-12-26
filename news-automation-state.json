@@ -6,7 +6,349 @@
     "verifiedCommit": "060b533b8109502506c0d28385f578956b12f812",
     "publishedCount": 38
   },
-  "pendingReport": null,
+  "pendingReport": {
+    "fromDate": "2026-12-25",
+    "throughDate": "2026-12-25",
+    "startKst": "2026-12-25T00:00:00+09:00",
+    "endKst": "2026-12-25T23:59:59+09:00",
+    "verifiedCommit": "79b75f6101a0ec045b9559302b5bff3289fa3e74",
+    "publishedCount": 23,
+    "publicationCommits": [
+      "79b75f6101a0ec045b9559302b5bff3289fa3e74"
+    ],
+    "cards": [
+      {
+        "file": "News/2026-12-25-deepseek-image-search.html",
+        "title": "DeepSeek 검색 API, 텍스트와 사진으로 이미지 검색 지원",
+        "source": "https://api-docs.deepseek.com/updates?entry=2026-12-25-search-api-now-supports-image-search",
+        "officialDate": "2026-12-25",
+        "additionalSources": [
+          {
+            "source": "https://api-docs.deepseek.com/guides/search/"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-25-genoffice-voice-control.html",
+        "title": "GenOffice, 모든 지원 언어로 음성 명령 처리 확대",
+        "source": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.549",
+        "publishedKst": "2026-12-25T00:31:04+09:00"
+      },
+      {
+        "file": "News/2026-12-25-copilot-jetbrains-cron.html",
+        "title": "GitHub Copilot, JetBrains에서 자동화 예약과 원격 대화 시작 지원",
+        "source": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+        "publishedKst": "2026-12-25T04:35:18+09:00",
+        "timeSource": "https://github.blog/changelog/feed/"
+      },
+      {
+        "file": "News/2026-12-25-heygen-hyperframes-background.html",
+        "title": "HeyGen HyperFrames, 터미널을 닫아도 영상 렌더링 계속 실행",
+        "source": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.70",
+        "publishedKst": "2026-12-25T09:03:29+09:00"
+      },
+      {
+        "file": "News/2026-12-25-createvision-brush-erase.html",
+        "title": "CreateVision AI, 브러시로 지울 부분을 지정하는 사진 편집 지원",
+        "source": "https://createvision.ai/changelog#erase-tools-paint-to-remove",
+        "officialDate": "2026-12-25"
+      },
+      {
+        "file": "News/2026-12-25-createvision-selective-face-swap.html",
+        "title": "CreateVision AI, 단체 사진에서 선택한 얼굴만 교체 지원",
+        "source": "https://createvision.ai/changelog#face-swap-pick-one-face",
+        "officialDate": "2026-12-25"
+      },
+      {
+        "file": "News/2026-12-25-kiro-sonnet-56.html",
+        "title": "Kiro, IDE·CLI·Crew·웹에 Claude Sonnet 5.6 시범 도입",
+        "source": "https://kiro.dev/changelog/models/sonnet-5-6",
+        "publishedKst": "2026-12-25T02:00:00+09:00",
+        "timeSource": "https://kiro.dev/changelog/feed.rss"
+      },
+      {
+        "file": "News/2026-12-25-vercel-openrouter-kimi-flash.html",
+        "title": "Vercel AI Gateway와 OpenRouter에서 Kimi K3.2 Flash 지원",
+        "source": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+        "publishedKst": "2026-12-25T09:00:00+09:00",
+        "timeSource": "https://vercel.com/atom",
+        "additionalSources": [
+          {
+            "source": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+            "publishedKst": "2026-12-25T22:57:46+09:00",
+            "timeSource": "https://openrouter.ai/api/v1/models?use_rss=true"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-25-vercel-token-pass-glm54.html",
+        "title": "Vercel Token Pass 두 요금제에 GLM 5.4 추가",
+        "source": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+        "publishedKst": "2026-12-25T04:00:00+09:00",
+        "timeSource": "https://vercel.com/atom"
+      },
+      {
+        "file": "News/2026-12-25-fal-minimax-h3-max-loop.html",
+        "title": "fal.ai, MiniMax H3 Max로 반복 재생용 영상 생성 지원",
+        "source": "https://fal.ai/models/minimax/h3-max/text-to-video/loop",
+        "publishedKst": "2026-12-25T02:51:09+09:00",
+        "timeSource": "https://fal.ai/changelog/rss.xml",
+        "additionalSources": [
+          {
+            "source": "https://fal.ai/models/minimax/h3-max/image-to-video/loop"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-25-deepgram-nova3-english.html",
+        "title": "Deepgram, 영어 녹음 파일을 받아쓰는 Nova-3 모델 업데이트",
+        "source": "https://developers.deepgram.com/changelog/2026/12/25",
+        "officialDate": "2026-12-25"
+      },
+      {
+        "file": "News/2026-12-25-alibaba-happyshrimp-music.html",
+        "title": "알리바바 클라우드, 음악 생성·편집 모델 HappyShrimp 2.0 공개",
+        "source": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-25-happyshrimp-2-0",
+        "officialDate": "2026-12-25",
+        "additionalSources": [
+          {
+            "source": "https://help.aliyun.com/zh/model-studio/happyshrimp-2-0"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-25-alibaba-kling-video.html",
+        "title": "알리바바 클라우드, Kling 4.5 프리뷰와 4 Flash 영상 모델 추가",
+        "source": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-25-kling-v4-flash",
+        "officialDate": "2026-12-25"
+      },
+      {
+        "file": "News/2026-12-25-alibaba-macaron-venti.html",
+        "title": "알리바바 클라우드, 코딩용 Macaron Venti Ultra와 Max 지원",
+        "source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models#intl-region-0-2026-12-25-macaron-venti-ultra-max",
+        "officialDate": "2026-12-25"
+      },
+      {
+        "file": "News/2026-12-25-dify-point-talk-codex.html",
+        "title": "Dify, 음성으로 워크플로 편집하고 Claude Code·Codex에서 앱 제작 지원",
+        "source": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+        "publishedKst": "2026-12-25T13:20:58+09:00"
+      },
+      {
+        "file": "News/2026-12-25-chatcut-local-agents.html",
+        "title": "ChatCut, DeepSeek Harness와 Claude Code에서 데스크톱 영상 편집 지원",
+        "source": "https://chatcut.io/docs/changelog/2026-12-25-agent-plugin-1-12-0-web-viewer-zoom-memory-default-fixes",
+        "officialDate": "2026-12-25"
+      },
+      {
+        "file": "News/2026-12-25-qwen-code-nightly-table-charts.html",
+        "title": "Qwen Code 시험판, 웹 셸에서 표를 차트로 만들고 원본 셀로 질문 지원",
+        "source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1-nightly.20261224.45019275",
+        "publishedKst": "2026-12-25T07:02:06+09:00"
+      },
+      {
+        "file": "News/2026-12-25-fireworks-nexus-model-choice.html",
+        "title": "Fireworks AI, Nexus 모든 요금제에서 공개 모델 직접 선택 지원",
+        "source": "https://docs.fireworks.ai/updates/changelog#2026-12-24",
+        "publishedKst": "2026-12-25T09:38:06+09:00",
+        "timeSource": "https://docs.fireworks.ai/updates/changelog/rss.xml"
+      },
+      {
+        "file": "News/2026-12-25-openrouter-mcp-media.html",
+        "title": "OpenRouter MCP, 대화창에서 생성한 영상과 음성 바로 재생",
+        "source": "https://x.com/OpenRouter/status/2136202696961171615",
+        "publishedKst": "2026-12-25T05:49:46.339+09:00",
+        "timeSource": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FOpenRouter%2Fstatus%2F2136202696961171615",
+        "additionalSources": [
+          {
+            "source": "https://openrouter.ai/docs/guides/overview/mcp-server"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-25-apiyi-muse-image-2.html",
+        "title": "APIYI, Muse Image 2.0으로 투명 배경 이미지 생성과 편집 지원",
+        "source": "https://docs.apiyi.com/en/changelog#muse-image-2-0-is-live",
+        "publishedKst": "2026-12-25T19:34:52+09:00",
+        "timeSource": "https://docs.apiyi.com/en/changelog/rss.xml"
+      },
+      {
+        "file": "News/2026-12-25-moyai-default-reasoning.html",
+        "title": "Moyai, 새 세션에 적용할 추론 강도 기본값 설정 지원",
+        "source": "https://github.com/BerriAI/moyai/releases/tag/v2026.1224.206",
+        "publishedKst": "2026-12-25T03:17:33+09:00",
+        "additionalSources": [
+          {
+            "source": "https://github.com/BerriAI/moyai/pull/1615"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-25-moyai-bot-delegation.html",
+        "title": "Moyai, 자동화에서 다른 봇에 작업 위임 지원",
+        "source": "https://github.com/BerriAI/moyai/releases/tag/v2026.1224.211",
+        "publishedKst": "2026-12-25T08:15:25+09:00",
+        "additionalSources": [
+          {
+            "source": "https://github.com/BerriAI/moyai/pull/1884"
+          }
+        ]
+      },
+      {
+        "file": "News/2026-12-25-moyai-automation-conditions.html",
+        "title": "Moyai, 자동화 조건을 먼저 확인해 불필요한 모델 호출 방지",
+        "source": "https://github.com/BerriAI/moyai/releases/tag/v2026.1225.221",
+        "publishedKst": "2026-12-25T18:17:28+09:00",
+        "additionalSources": [
+          {
+            "source": "https://github.com/BerriAI/moyai/pull/1906"
+          }
+        ]
+      }
+    ],
+    "checkedServices": [
+      "OpenAI / ChatGPT",
+      "Google / Gemini",
+      "Claude / Anthropic",
+      "Perplexity",
+      "xAI / Grok",
+      "ElevenLabs",
+      "Flowith",
+      "Genspark",
+      "Notion AI",
+      "Poe",
+      "Character AI",
+      "Cursor",
+      "Suno",
+      "Runway",
+      "HeyGen",
+      "Lilys AI / Readray",
+      "Skywork",
+      "Manus",
+      "Canva AI",
+      "Gemini Notebook / NotebookLM",
+      "DeepSeek",
+      "Midjourney",
+      "Replit",
+      "Gamma",
+      "InlineAI"
+    ],
+    "additionalServices": [
+      "GitHub Copilot",
+      "Microsoft Copilot",
+      "Kiro",
+      "AWS",
+      "Vercel",
+      "Moyai",
+      "Dify",
+      "Qwen",
+      "Kimi",
+      "Alibaba Cloud",
+      "Kling AI",
+      "MiniMax",
+      "fal.ai",
+      "OpenRouter",
+      "APIYI",
+      "Deepgram",
+      "Fireworks AI",
+      "ChatCut",
+      "CreateVision AI",
+      "Base44",
+      "OpenClaw",
+      "GenOffice",
+      "FASHN AI",
+      "Murf",
+      "Gradium",
+      "Astria",
+      "Lovable",
+      "Google Antigravity",
+      "Mistral AI",
+      "Higgsfield",
+      "Fetchply",
+      "Inferway"
+    ],
+    "verification": {
+      "newsBefore": 755,
+      "newsAfter": 778,
+      "originalNoticesPreserved": 16,
+      "otherFieldsPreserved": true,
+      "existingNewsPreserved": true,
+      "htmlVerified": 23,
+      "officialLinks": 31,
+      "newServiceTags": [
+        "Alibaba Cloud",
+        "Deepgram",
+        "Dify",
+        "ChatCut",
+        "Fireworks AI",
+        "OpenRouter",
+        "APIYI",
+        "Moyai"
+      ],
+      "orderVerified": true,
+      "changedFileCount": 24,
+      "allChangedBlobsCompared": true,
+      "remoteMainVerified": true
+    },
+    "exclusions": [
+      "Base44 감사 로그 필드 변경, 기존 기능을 시연한 HeyGen Computer 영상, Fetchply와 HyperFrames의 오류 수정, Inferway의 토큰 행사 제외",
+      "FASHN 브러시 편집과 OpenClaw 정식판 등은 한국시간 26일에 게시돼 다음 검토로 이관",
+      "같은 날 공개한 Kimi K3.2 Flash의 Vercel과 OpenRouter 제공 경로는 한 카드에 통합"
+    ],
+    "coverageLimits": [
+      "InlineAI 비공개 변경 기록은 열람할 수 없어 공식 블로그와 공개 영상으로 보완함. Poe 블로그 로그인 제한은 공식 Creator 변경 기록과 운영 계정으로 보완함.",
+      "공개 영상과 운영 계정만 확인할 수 있어 로그인 전용 자료와 전체 게시 이력은 미검증. 일부 공식 사이트의 이전 주소와 피드가 열리지 않아 현재 공식 변경 기록과 공지로 확인함."
+    ],
+    "unverified": [
+      {
+        "topic": "Codex CLI 0.181.0-alpha.17~22",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+        "reason": "공식 배포 기록에 버전만 표기돼 신규 기능을 확인할 수 없음"
+      },
+      {
+        "topic": "Copilot CLI 1.0.130-8·9",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-9",
+        "relatedSource": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-8",
+        "reason": "수정과 변경이라는 설명만 있어 범위를 확인할 수 없음"
+      },
+      {
+        "topic": "Kimi K3.2 Flash의 자체 공개 API 개방",
+        "url": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+        "reason": "25일 자체 공개 API 개방을 입증하는 공식 발표를 찾지 못해 별도 게시하지 않고 실제 확인한 두 중계 서비스만 반영함."
+      }
+    ],
+    "nextReviewKst": [
+      {
+        "topic": "HeyGen HyperFrames 0.10.72",
+        "url": "https://hyperframes.heygen.com/changelog#hyperframes-v0-10-72",
+        "publishedKst": "2026-12-26T00:09:48+09:00"
+      },
+      {
+        "topic": "FASHN AI 이미지 편집기의 브러시 부분 수정",
+        "url": "https://fashn.ai/changelog/app-image-editor-brush",
+        "publishedKst": "2026-12-26T01:00:00+09:00"
+      },
+      {
+        "topic": "GitHub Copilot CLI 1.0.130-10",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-10",
+        "publishedKst": "2026-12-26T05:18:12+09:00"
+      },
+      {
+        "topic": "Perplexity의 DeepSeek V4.1 Flash 1017 지원 종료 예고",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog#december-2026",
+        "publishedKst": "2026-12-26T07:21:47+09:00"
+      },
+      {
+        "topic": "OpenClaw 2026.12.21 정식판과 기존 베타 기능 중복 검토",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+        "publishedKst": "2026-12-26T08:17:27+09:00"
+      }
+    ],
+    "failures": [],
+    "completionEligible": true,
+    "requiresSuccessfulReport": true,
+    "completionNote": "25개 지정 서비스를 개별 확인하고 23건을 게시한 뒤 원격 파일과 변경 목록을 검증함. 같은 기간과 SHA에 대한 이번 성공 보고를 다음 실행에서 확인한 뒤 12월 25일을 완료일로 확정함."
+  },
   "skippedAnnouncements": [
     {
       "date": "2026-12-21",
@@ -343,6 +685,72 @@
       "url": "https://docs.base44.com/changelog/product#one-click-fixes-for-more-vulnerable-packages",
       "topic": "Base44 의존성 자동 업데이트 범위 확대",
       "reason": "기존 보안 패치 적용 대상 확대"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://docs.base44.com/changelog/developers#december-24-2026",
+      "topic": "Base44 감사 이벤트 이메일 표시 기준 변경",
+      "reason": "감사 로그의 기존 필드 변경이며 에이전트 사용 방식에 변화 없음"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://x.com/HeyGen/status/2136274796841521247",
+      "topic": "HeyGen Computer의 정지 이미지 기반 영상 제작 예시",
+      "reason": "기존 GPT Image와 Seedance 조합 시연"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.69",
+      "topic": "HyperFrames 0.10.69",
+      "reason": "영상 재생 오류와 렌더링 안정화"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.71",
+      "topic": "HyperFrames 0.10.71",
+      "reason": "실행 취소 후 파일 유실 및 재생 오류 방지"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://fetchply.com/changelog#release-v5-87",
+      "topic": "Fetchply 5.87",
+      "reason": "기존 WhatsApp 자동 메시지 전송 오류 수정"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://fetchply.com/changelog#release-v5-86",
+      "topic": "Fetchply 5.86",
+      "reason": "채팅과 주문 알림의 오류 수정"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://inferway.ai/changelog",
+      "topic": "Inferway 연말 토큰 행사",
+      "reason": "일시적인 이용 혜택"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-7",
+      "topic": "GitHub Copilot CLI 1.0.130-7",
+      "reason": "기존 권한 검토와 시작 성능 개선, 오류 복구"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.17-preview.7",
+      "topic": "Copilot SDK 2.0.17 미리 보기 7",
+      "reason": "미사용 내부 메서드 정리"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.17-preview.8",
+      "topic": "Copilot SDK 2.0.17 미리 보기 8",
+      "reason": "세션 상태 조회 지연 개선"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.17-preview.9",
+      "topic": "Copilot SDK 2.0.17 미리 보기 9",
+      "reason": "일부 모델의 기본 테스트 지침 변경"
     }
   ]
 }
