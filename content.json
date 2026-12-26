@@ -206,6 +206,144 @@
   "news": [
     {
       "service": "Vercel",
+      "title": "Vercel Token Pass 두 요금제에 GLM 5.4 추가",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-vercel-token-pass-glm54.html"
+    },
+    {
+      "service": "Vercel",
+      "title": "Vercel AI Gateway와 OpenRouter에서 Kimi K3.2 Flash 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-vercel-openrouter-kimi-flash.html"
+    },
+    {
+      "service": "Qwen",
+      "title": "Qwen Code 시험판, 웹 셸에서 표를 차트로 만들고 원본 셀로 질문 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-qwen-code-nightly-table-charts.html"
+    },
+    {
+      "service": "OpenRouter",
+      "title": "OpenRouter MCP, 대화창에서 생성한 영상과 음성 바로 재생",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-openrouter-mcp-media.html"
+    },
+    {
+      "service": "Moyai",
+      "title": "Moyai, 자동화에서 다른 봇에 작업 위임 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-moyai-bot-delegation.html"
+    },
+    {
+      "service": "Moyai",
+      "title": "Moyai, 자동화 조건을 먼저 확인해 불필요한 모델 호출 방지",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-moyai-automation-conditions.html"
+    },
+    {
+      "service": "Moyai",
+      "title": "Moyai, 새 세션에 적용할 추론 강도 기본값 설정 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-moyai-default-reasoning.html"
+    },
+    {
+      "service": "Kiro",
+      "title": "Kiro, IDE·CLI·Crew·웹에 Claude Sonnet 5.6 시범 도입",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-kiro-sonnet-56.html"
+    },
+    {
+      "service": "HeyGen",
+      "title": "HeyGen HyperFrames, 터미널을 닫아도 영상 렌더링 계속 실행",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-heygen-hyperframes-background.html"
+    },
+    {
+      "service": "Copilot",
+      "title": "GitHub Copilot, JetBrains에서 자동화 예약과 원격 대화 시작 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-copilot-jetbrains-cron.html"
+    },
+    {
+      "service": "Genspark",
+      "title": "GenOffice, 모든 지원 언어로 음성 명령 처리 확대",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-genoffice-voice-control.html"
+    },
+    {
+      "service": "Fireworks AI",
+      "title": "Fireworks AI, Nexus 모든 요금제에서 공개 모델 직접 선택 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-fireworks-nexus-model-choice.html"
+    },
+    {
+      "service": "fal.ai",
+      "title": "fal.ai, MiniMax H3 Max로 반복 재생용 영상 생성 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-fal-minimax-h3-max-loop.html"
+    },
+    {
+      "service": "Dify",
+      "title": "Dify, 음성으로 워크플로 편집하고 Claude Code·Codex에서 앱 제작 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-dify-point-talk-codex.html"
+    },
+    {
+      "service": "DeepSeek",
+      "title": "DeepSeek 검색 API, 텍스트와 사진으로 이미지 검색 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-deepseek-image-search.html"
+    },
+    {
+      "service": "Deepgram",
+      "title": "Deepgram, 영어 녹음 파일을 받아쓰는 Nova-3 모델 업데이트",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-deepgram-nova3-english.html"
+    },
+    {
+      "service": "CreateVision AI",
+      "title": "CreateVision AI, 브러시로 지울 부분을 지정하는 사진 편집 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-createvision-brush-erase.html"
+    },
+    {
+      "service": "CreateVision AI",
+      "title": "CreateVision AI, 단체 사진에서 선택한 얼굴만 교체 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-createvision-selective-face-swap.html"
+    },
+    {
+      "service": "ChatCut",
+      "title": "ChatCut, DeepSeek Harness와 Claude Code에서 데스크톱 영상 편집 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-chatcut-local-agents.html"
+    },
+    {
+      "service": "APIYI",
+      "title": "APIYI, Muse Image 2.0으로 투명 배경 이미지 생성과 편집 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-apiyi-muse-image-2.html"
+    },
+    {
+      "service": "Alibaba Cloud",
+      "title": "알리바바 클라우드, Kling 4.5 프리뷰와 4 Flash 영상 모델 추가",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-alibaba-kling-video.html"
+    },
+    {
+      "service": "Alibaba Cloud",
+      "title": "알리바바 클라우드, 코딩용 Macaron Venti Ultra와 Max 지원",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-alibaba-macaron-venti.html"
+    },
+    {
+      "service": "Alibaba Cloud",
+      "title": "알리바바 클라우드, 음악 생성·편집 모델 HappyShrimp 2.0 공개",
+      "date": "2026-12-25",
+      "file": "News/2026-12-25-alibaba-happyshrimp-music.html"
+    },
+    {
+      "service": "Vercel",
       "title": "Vercel, MCP 도구별 응답 크기 분석 지원",
       "date": "2026-12-24",
       "file": "News/2026-12-24-vercel-mcp-response-size.html"
@@ -5115,6 +5253,38 @@
     {
       "name": "Kilo Code",
       "color": "#ad7109"
+    },
+    {
+      "name": "Alibaba Cloud",
+      "color": "#db5f13"
+    },
+    {
+      "name": "Deepgram",
+      "color": "#04855c"
+    },
+    {
+      "name": "Dify",
+      "color": "#2256c5"
+    },
+    {
+      "name": "ChatCut",
+      "color": "#9c385e"
+    },
+    {
+      "name": "Fireworks AI",
+      "color": "#7b4eb4"
+    },
+    {
+      "name": "OpenRouter",
+      "color": "#415275"
+    },
+    {
+      "name": "APIYI",
+      "color": "#147684"
+    },
+    {
+      "name": "Moyai",
+      "color": "#89542c"
     }
   ]
 }
