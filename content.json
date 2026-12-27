@@ -205,6 +205,204 @@
   ],
   "news": [
     {
+      "service": "useapi.net",
+      "title": "useapi.net, 여러 AI 서비스의 모델과 비용을 조회하는 통합 MCP 공개",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-useapi-model-catalog.html"
+    },
+    {
+      "service": "SoundGen",
+      "title": "SoundGen, 보컬과 악기 분리에 고음질 모델 선택 기능 추가",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-soundgen-high-quality-stems.html"
+    },
+    {
+      "service": "Requesty",
+      "title": "Requesty, 대화 API에서 도구 검색과 지연 로딩 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-requesty-tool-search.html"
+    },
+    {
+      "service": "Reliant",
+      "title": "Reliant, 에이전트 작성 파일의 Gmail 첨부와 Attio 계정 연결 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-reliant-gmail-attio.html"
+    },
+    {
+      "service": "Reliant",
+      "title": "Reliant, 소유자의 시간대에 맞춘 워크플로 예약 실행 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-reliant-timezone-workflows.html"
+    },
+    {
+      "service": "Qwen",
+      "title": "Qwen Code, Linux·macOS ARM64용 Bun 실행 파일 시험 배포",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-qwen-code-bun-arm.html"
+    },
+    {
+      "service": "Qwen",
+      "title": "Qwen Code 0.32, 받은 편지함 AI 분석과 에이전트 팀 작업 추적 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-qwen-code-inbox-team.html"
+    },
+    {
+      "service": "OpenClaw",
+      "title": "OpenClaw, 대화별 자동화 일괄 중지와 계정 복구 정보 저장 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-openclaw-automation-pause-id.html"
+    },
+    {
+      "service": "OpenClaw",
+      "title": "OpenClaw 베타, 지식 문서 버전 복원과 휴면 대화 재개 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-openclaw-beta-knowledge-restore.html"
+    },
+    {
+      "service": "NagaAI",
+      "title": "NagaAI, PixVerse 참조 영상과 멀티모달 임베딩 입력 확대",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-naga-multimedia.html"
+    },
+    {
+      "service": "NagaAI",
+      "title": "NagaAI, 화자를 따라가는 세로 영상 변환과 자막 삽입 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-naga-video-reframe.html"
+    },
+    {
+      "service": "NagaAI",
+      "title": "NagaAI, 한 번의 영상 생성으로 여러 결과 파일 내려받기 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-naga-video-outputs.html"
+    },
+    {
+      "service": "NagaAI",
+      "title": "NagaAI, 영상에서 지정한 구간이나 물체만 다시 편집하는 기능 추가",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-naga-video-region.html"
+    },
+    {
+      "service": "NagaAI",
+      "title": "NagaAI, 기존 영상에 프레임을 추가해 움직임을 부드럽게 만드는 기능 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-naga-video-frames.html"
+    },
+    {
+      "service": "Munito AI",
+      "title": "Munito AI, 기존 DeepSeek V4 Flash 요청을 V4.1 Flash 1214로 전환",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-munito-deepseek-flash.html"
+    },
+    {
+      "service": "Moyai",
+      "title": "Moyai, Slack 대화에서 앞서 지정한 채널로 메시지 전송 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-moyai-slack-context.html"
+    },
+    {
+      "service": "Moyai",
+      "title": "Moyai, 대화와 봇에 격리 모드 및 개인화 선택 기능 추가",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-moyai-incognito.html"
+    },
+    {
+      "service": "Impossibl",
+      "title": "Impossibl, 이미지 입력과 5단계 추론을 지원하는 GLM 5.4 변형 모델 추가",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-impossibl-glm-54.html"
+    },
+    {
+      "service": "HeyGen",
+      "title": "HeyGen HyperFrames, 영상 프로젝트 공유에 필요한 파일과 누락 항목 확인 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-heygen-hyperframes-dependencies.html"
+    },
+    {
+      "service": "HeyGen",
+      "title": "HeyGen CLI, 이미지·음악·영상 생성과 영상 해상도 확대 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-heygen-cli-media.html"
+    },
+    {
+      "service": "Nous Research",
+      "title": "Hermes Agent 시험판, 완료한 작업의 반복 실행 예약 제안",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-hermes-repeat-suggestion.html"
+    },
+    {
+      "service": "GlobalGPT",
+      "title": "GlobalGPT, 웹 채팅과 API·CLI에 Kimi K3.2 Flash 추가",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-globalgpt-kimi-flash.html"
+    },
+    {
+      "service": "Copilot",
+      "title": "GitHub Copilot CLI, 내장 GitHub MCP 서버의 인증 분리 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-copilot-cli-github-mcp-auth.html"
+    },
+    {
+      "service": "Genspark",
+      "title": "GenOffice, 표와 다이어그램 변환 및 Visio·draw.io·Mermaid 가져오기 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-genoffice-whiteboard-import.html"
+    },
+    {
+      "service": "Genfeed",
+      "title": "Genfeed, ChatGPT와 Codex 전용 MCP 연결 주소 추가",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-genfeed-chatgpt-codex-mcp.html"
+    },
+    {
+      "service": "Fetchply",
+      "title": "Fetchply, API와 MCP 서버의 분당 요청 한도 5배 확대",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-fetchply-api-mcp-limits.html"
+    },
+    {
+      "service": "FASHN AI",
+      "title": "FASHN AI, 브러시로 칠한 부분만 지정해 사진 수정 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-fashn-brush-edit.html"
+    },
+    {
+      "service": "fal.ai",
+      "title": "fal.ai, Mureka 9.5 연주곡 생성 시 목표 길이 지정 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-fal-mureka-instrumental-duration.html"
+    },
+    {
+      "service": "ChatCut",
+      "title": "ChatCut, 참고 음원이나 직접 부른 멜로디로 음악 생성 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-chatcut-music-reference-melody.html"
+    },
+    {
+      "service": "Breme",
+      "title": "Breme, Kling Image 4.0으로 최대 4K 이미지 생성 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-breme-kling-image-4.html"
+    },
+    {
+      "service": "agentes.chat",
+      "title": "agentes.chat, 텔레그램 메시지로 자동 작업 시작 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-agentes-telegram-routines.html"
+    },
+    {
+      "service": "agentes.chat",
+      "title": "agentes.chat, 에이전트 전화 발신과 새 에이전트 기본 비공개 설정 도입",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-agentes-agent-calls.html"
+    },
+    {
+      "service": "agentes.chat",
+      "title": "agentes.chat, 사용 한도 도달 시 다른 AI 계정으로 작업 이어가기 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-agentes-account-fallback.html"
+    },
+    {
       "service": "Vercel",
       "title": "Vercel Token Pass 두 요금제에 GLM 5.4 추가",
       "date": "2026-12-25",
@@ -5285,6 +5483,54 @@
     {
       "name": "Moyai",
       "color": "#89542c"
+    },
+    {
+      "name": "GlobalGPT",
+      "color": "#375f96"
+    },
+    {
+      "name": "Fetchply",
+      "color": "#006b51"
+    },
+    {
+      "name": "SoundGen",
+      "color": "#8353bd"
+    },
+    {
+      "name": "Breme",
+      "color": "#955115"
+    },
+    {
+      "name": "useapi.net",
+      "color": "#277276"
+    },
+    {
+      "name": "Munito AI",
+      "color": "#19684c"
+    },
+    {
+      "name": "Impossibl",
+      "color": "#a53567"
+    },
+    {
+      "name": "Requesty",
+      "color": "#5c448a"
+    },
+    {
+      "name": "NagaAI",
+      "color": "#b44219"
+    },
+    {
+      "name": "agentes.chat",
+      "color": "#1851a3"
+    },
+    {
+      "name": "Reliant",
+      "color": "#814772"
+    },
+    {
+      "name": "Genfeed",
+      "color": "#046185"
     }
   ]
 }
