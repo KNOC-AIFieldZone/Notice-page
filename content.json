@@ -247,6 +247,12 @@
       "file": "News/2026-12-26-qwen-code-inbox-team.html"
     },
     {
+      "service": "Polymet",
+      "title": "Polymet, Figma 파일 직접 업로드와 새 Claude·GPT 모델 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-polymet-figma-models.html"
+    },
+    {
       "service": "OpenClaw",
       "title": "OpenClaw, 대화별 자동화 일괄 중지와 계정 복구 정보 저장 지원",
       "date": "2026-12-26",
@@ -317,6 +323,12 @@
       "title": "HeyGen HyperFrames, 영상 프로젝트 공유에 필요한 파일과 누락 항목 확인 지원",
       "date": "2026-12-26",
       "file": "News/2026-12-26-heygen-hyperframes-dependencies.html"
+    },
+    {
+      "service": "HeyGen",
+      "title": "HeyGen HyperFrames, 영상 캡처 없이 프로젝트 분석과 프레임 단위 탐색 지원",
+      "date": "2026-12-26",
+      "file": "News/2026-12-26-heygen-hyperframes-compile.html"
     },
     {
       "service": "HeyGen",
@@ -5531,6 +5543,10 @@
     {
       "name": "Genfeed",
       "color": "#046185"
+    },
+    {
+      "name": "Polymet",
+      "color": "#5547b1"
     }
   ]
 }
