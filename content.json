@@ -205,6 +205,234 @@
   ],
   "news": [
     {
+      "service": "Voice AI Portal",
+      "title": "Voice AI Portal, AI 상담원이 통화 중 처리한 예약·전송 결과를 고객과 공유",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-voice-ai-portal-call-actions.html"
+    },
+    {
+      "service": "Vercel",
+      "title": "Vercel AI SDK, Open Responses에서 출처 링크와 함수 입력 스트리밍 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-vercel-sdk-open-responses.html"
+    },
+    {
+      "service": "Vercel",
+      "title": "Vercel AI SDK, Meta 모델의 내장 웹 검색과 대화 재현 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-vercel-sdk-meta-search.html"
+    },
+    {
+      "service": "Vercel",
+      "title": "Vercel AI SDK, Claude Code 백그라운드 작업 대기 시간 설정 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-vercel-sdk-claude-wait.html"
+    },
+    {
+      "service": "Vercel",
+      "title": "Vercel AI Gateway, 요청 난이도와 비용에 맞춘 모델 자동 선택 베타 공개",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-vercel-auto-routing.html"
+    },
+    {
+      "service": "useapi.net",
+      "title": "useapi.net, 통합 MCP로 8개 서비스의 영상·이미지·음악·음성 생성 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-useapi-mcp-generation.html"
+    },
+    {
+      "service": "SoundGen",
+      "title": "SoundGen, 음악 박자에 맞춰 지정한 단어를 영상에 표시하는 기능 추가",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-soundgen-beat-text.html"
+    },
+    {
+      "service": "Qwen",
+      "title": "Qwen Code 시험판, 작업 공간 간 세션 이동과 모델 ID 변경 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-qwen-code-session-transfer.html"
+    },
+    {
+      "service": "OpenSandbox",
+      "title": "OpenSandbox 출시 후보판, Fast Sandbox 접근 제어와 스냅샷 제외 설정 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-opensandbox-fast-access.html"
+    },
+    {
+      "service": "Moyai",
+      "title": "Moyai, 첫 대화로 봇의 역할과 목표·일정 설정 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-moyai-bot-setup.html"
+    },
+    {
+      "service": "Moyai",
+      "title": "Moyai, 진행 중인 작업의 4시간 제한 해제와 장기 작업 중 도구 연결 유지",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-moyai-long-jobs.html"
+    },
+    {
+      "service": "Moyai",
+      "title": "Moyai, 에이전트가 작성한 표를 Slack 표 형식으로 전송",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-moyai-slack-tables.html"
+    },
+    {
+      "service": "MindRoom",
+      "title": "MindRoom, 모델 별칭마다 다른 Claude Code 구독 연결 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-mindroom-claude-alias.html"
+    },
+    {
+      "service": "MindRoom",
+      "title": "MindRoom, 데스크톱에서 계정별 독립 앱 실행 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-mindroom-separate-apps.html"
+    },
+    {
+      "service": "MindRoom",
+      "title": "MindRoom, 대화 의미 검색 자동 설정과 짧은 제목으로 스레드 찾기 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-mindroom-semantic-search.html"
+    },
+    {
+      "service": "M Studio",
+      "title": "M Studio, 체험판에서 1080p 미리보기 영상 자동 제작 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-m-studio-trial-preview.html"
+    },
+    {
+      "service": "M Studio",
+      "title": "M Studio, 무제한 요금제의 사용량 초과 시에도 영상 제작 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-m-studio-unlimited-queue.html"
+    },
+    {
+      "service": "Layer AI",
+      "title": "Layer AI, MCP 모델 조회 한도를 분당 1,500건으로 별도 제공",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-layer-mcp-model-limits.html"
+    },
+    {
+      "service": "Kilo Code",
+      "title": "Kilo Code, JetBrains에서 저장한 클라우드 환경 선택 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-kilo-jetbrains-cloud.html"
+    },
+    {
+      "service": "Inference APIs",
+      "title": "Inference APIs, Qwen 세 모델에서 출력 한도에 추론 토큰 반영",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-inference-apis-qwen-budget.html"
+    },
+    {
+      "service": "HeyGen",
+      "title": "HeyGen HyperFrames, 영상 속 요소의 노출 구간과 장면별 오류 검사 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-heygen-motion-check.html"
+    },
+    {
+      "service": "HeyGen",
+      "title": "HeyGen HyperFrames, 분산 렌더링에서 복잡한 장면의 처리 시간 단축",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-heygen-large-tiles.html"
+    },
+    {
+      "service": "Nous Research",
+      "title": "Hermes Agent 시험판, 연결한 컴퓨터의 사양과 용도를 작업에 반영",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-hermes-machine-info.html"
+    },
+    {
+      "service": "Genfeed",
+      "title": "Genfeed, Meta 광고별 예산·대상 설정과 여러 계정의 성과 조회 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-genfeed-meta-ads.html"
+    },
+    {
+      "service": "Genfeed",
+      "title": "Genfeed, 일부 이미지·영상 생성 비용을 실제 사용량에 따라 정산",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-genfeed-usage-settlement.html"
+    },
+    {
+      "service": "Qwen",
+      "title": "Fun-ASR, 음성 데이터 직접 입력과 로컬 자막 저장 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-fun-asr-captions.html"
+    },
+    {
+      "service": "Famulor",
+      "title": "Famulor, 주소록 연락처를 AI 비서에 정기적으로 가져오는 기능 추가",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-famulor-carddav.html"
+    },
+    {
+      "service": "Famulor",
+      "title": "Famulor, 여러 AI 비서의 모의 테스트 일괄 실행과 결과 비교 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-famulor-test-suite.html"
+    },
+    {
+      "service": "Enginy",
+      "title": "Enginy, API와 MCP에서 시험 메일의 받은편지함 도착 여부 확인 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-enginy-inbox-placement.html"
+    },
+    {
+      "service": "Enginy",
+      "title": "Enginy, AI Finder 결과를 새 목록에 한 번에 가져오는 MCP 기능 추가",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-enginy-ai-finder-lists.html"
+    },
+    {
+      "service": "DeepSeek",
+      "title": "DeepSeek Harness, 세션 본문 검색과 작업별 보조 모델 설정 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-deepseek-harness-search.html"
+    },
+    {
+      "service": "CrewAI",
+      "title": "CrewAI, 엑셀 파일 의미 검색과 GPT-6 Luna 추론 강도 설정 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-crewai-excel-search.html"
+    },
+    {
+      "service": "ChatCut",
+      "title": "ChatCut 웹, 여러 Google Drive 계정 연결과 한국어 편집 환경 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-chatcut-drive-accounts.html"
+    },
+    {
+      "service": "CaptionBolt",
+      "title": "CaptionBolt, 영상 제목에 맞춰 자막을 자동으로 숨기고 얼굴을 피하는 배치 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-captionbolt-auto-caption-layout.html"
+    },
+    {
+      "service": "AgentSCM",
+      "title": "AgentSCM, 코딩 에이전트별 모델 정책 동기화와 변경 사항 병합 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-agentscm-model-policy.html"
+    },
+    {
+      "service": "AgentKit",
+      "title": "AgentKit 시험판, 영상 제작 전 구성 점검과 인코딩 결과 검토 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-agentkit-motion-video.html"
+    },
+    {
+      "service": "agentes.chat",
+      "title": "agentes.chat, AI 에이전트별 이메일 주소와 자체 도메인 지원",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-agentes-email.html"
+    },
+    {
+      "service": "Agaro",
+      "title": "Agaro Agent, 프로젝트 공유 대화에 업무 기록별 열람 권한 적용",
+      "date": "2026-12-27",
+      "file": "News/2026-12-27-agaro-agent-chat-access.html"
+    },
+    {
       "service": "useapi.net",
       "title": "useapi.net, 여러 AI 서비스의 모델과 비용을 조회하는 통합 MCP 공개",
       "date": "2026-12-26",
@@ -5547,6 +5775,58 @@
     {
       "name": "Polymet",
       "color": "#5547b1"
+    },
+    {
+      "name": "CrewAI",
+      "color": "#b6422e"
+    },
+    {
+      "name": "MindRoom",
+      "color": "#475c91"
+    },
+    {
+      "name": "AgentSCM",
+      "color": "#246050"
+    },
+    {
+      "name": "Famulor",
+      "color": "#8243a0"
+    },
+    {
+      "name": "Voice AI Portal",
+      "color": "#19537f"
+    },
+    {
+      "name": "Inference APIs",
+      "color": "#0e6856"
+    },
+    {
+      "name": "M Studio",
+      "color": "#973750"
+    },
+    {
+      "name": "CaptionBolt",
+      "color": "#864e15"
+    },
+    {
+      "name": "Layer AI",
+      "color": "#513498"
+    },
+    {
+      "name": "Agaro",
+      "color": "#026477"
+    },
+    {
+      "name": "Enginy",
+      "color": "#9e3040"
+    },
+    {
+      "name": "AgentKit",
+      "color": "#7b502c"
+    },
+    {
+      "name": "OpenSandbox",
+      "color": "#4859ab"
     }
   ]
 }
